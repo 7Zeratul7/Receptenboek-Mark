@@ -383,5 +383,14 @@ window.UITLEG = [
   { id: 'selderijzout', naam: 'Selderijzout', namen: ['selderijzout'],
     wat: 'Zout gemengd met gemalen selderijzaad: hartig en een beetje kruidig. Klassiek in een Bloody Mary.',
     waar: 'Bij de kruiden (Verstegen of Euroma), niet overal.',
-    tip: 'Niet te vinden? Een snufje gewoon zout.' }
+    tip: 'Niet te vinden? Een snufje gewoon zout.' },
+  { id: 'ingelegde-citroen', naam: 'Ingelegde citroen', namen: ['ingelegde citroen'],
+    wat: 'Citroenen die wekenlang in zout en hun eigen sap zijn ingelegd, zoals in Marokko. De schil wordt zacht en smaakt zout, zuur en een beetje bloemig, zonder de scherpte van verse citroen.',
+    waar: 'Marokkaanse of Turkse supermarkt en de toko, in een pot; soms bij de wereldkeuken van de grote supermarkt.',
+    tip: 'Niet te vinden? Kook dunne plakjes verse citroen 10 minuten in water met zout en een beetje suiker. Een dicht potje blijft maanden goed in de koelkast.' },
+  { id: 'rozenwater', naam: 'Rozenwater', namen: ['rozenwater'],
+    wat: 'Water met de geur van rozen (oranjebloesemwater: van sinaasappelbloesem). Een paar druppels geven desserts in het Midden-Oosten hun bloemige geur.',
+    waar: 'Turkse of Marokkaanse supermarkt en de toko; PLUS heeft het (Souq) bij de wereldkeuken. Pas op: in de drogisterij is rozenwater vaak gezichtsreiniger, dat is niet om te eten.',
+    tip: 'Gebruik het met mate: te veel smaakt naar zeep. Niet te vinden? Vanille, of een beetje geraspte sinaasappelschil.' }
+
 ];

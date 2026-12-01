@@ -369,5 +369,10 @@ window.HOOFD = {
   'khao-man-gai': ['kip', 'rijst', 'gember'],
   'iskender-kebab': ['lamsvlees', 'brood', 'yoghurt', 'tomatensaus'],
   'leche-frita': ['melk', 'ei', 'kaneelsuiker'],
-  'kibbeling': ['witvis', 'friet', 'remoulade', 'knoflooksaus']
+  'kibbeling': ['witvis', 'friet', 'remoulade', 'knoflooksaus'],
+  stifado: ['rundvlees', 'sjalotjes', 'tomaat', 'rode wijn'],
+  'kip-citroen-olijven': ['kip', 'ingelegde citroen', 'olijven'],
+  'bangers-and-mash': ['braadworst', 'aardappelpuree', 'uienjus', 'doperwten'],
+  pindasoep: ['kip', 'pindakaas', 'bakbanaan'],
+  muhallabia: ['melk', 'room', 'pistache']
 };

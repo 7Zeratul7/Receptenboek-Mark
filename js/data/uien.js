@@ -159,6 +159,11 @@ window.UIEN = {
     /* Week van 2026-11-24 */
     'feijoada': { ui: ['gele ui', 'Zacht gebakken in het spekvet geeft hij de zoete basis en valt hij in ruim twee uur stoven helemaal weg tussen de bonen', 'witte ui'] },
     'luikse-balletjes': { ui: ['gele ui', 'In halve ringen goudbruin gebakken wordt hij zoet en zacht als jam, en dat is samen met de stroop de kern van de Luikse saus', 'rode ui'] },
-    'iskender-kebab': { ui: ['gele ui', 'Je gebruikt alleen het sap in de marinade; een sappige gele ui geeft het meeste sap en maakt het vlees mals', 'witte ui'] }
+    'iskender-kebab': { ui: ['gele ui', 'Je gebruikt alleen het sap in de marinade; een sappige gele ui geeft het meeste sap en maakt het vlees mals', 'witte ui'] },
+    /* Week van 2026-12-01 */
+    'stifado': { ui: ['gele ui', 'Gesnipperd valt hij in de lange stooftijd helemaal weg en maakt hij de saus zoet; de hele sjalotjes zijn de uien die je ziet', 'witte ui'], sjalot: ['sjalot', 'Kleine sjalotjes blijven heel in de stoof en worden zoet en zacht, zoals de kleine uitjes in Griekenland', 'zilveruitjes', 'rode ui'] },
+    'kip-citroen-olijven': { ui: ['gele ui', 'Geraspt smelt hij in de saus en maakt hem dik en zoet, zoals in Marokko', 'rode ui'] },
+    'bangers-and-mash': { ui: ['gele ui', 'Twintig minuten langzaam gebakken wordt hij zoet en bruin; dat is de smaak van de jus', 'rode ui'] },
+    'pindasoep': { ui: ['gele ui', 'Hij trekt mee in de bouillon en geeft de soep een zoete basis', 'witte ui', 'sjalot'] }
   }
 };

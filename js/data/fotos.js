@@ -96,6 +96,12 @@ window.FOTOS = {
   "licentie": "CC BY-SA 3.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Mi_Goreng_GM.jpg"
  },
+ "bangers-and-mash": {
+  "src": "img/bangers-and-mash.jpg",
+  "auteur": "anokarina",
+  "licentie": "CC BY-SA 2.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:Sausage_and_mash_with_peas.jpg"
+ },
  "banh-mi": {
   "src": "img/banh-mi.jpg",
   "auteur": "nsaum75¡שיחת!‎",
@@ -749,6 +755,12 @@ window.FOTOS = {
   "licentie": "CC BY-SA 2.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Cashewchickenphoto.jpg"
  },
+ "kip-citroen-olijven": {
+  "src": "img/kip-citroen-olijven.jpg",
+  "auteur": "BBouchra00",
+  "licentie": "CC BY-SA 4.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:Tajine-marocain-un-plat-varie-et-sain_(cropped).jpg"
+ },
  "kip-dutch-oven": {
   "src": "img/kip-dutch-oven.jpg",
   "auteur": "Evan Swigart",
@@ -1241,6 +1253,12 @@ window.FOTOS = {
   "licentie": "CC BY-SA 2.5",
   "bron": "https://commons.wikimedia.org/wiki/File:MussakasMeMelitsanesKePatates01.JPG"
  },
+ "muhallabia": {
+  "src": "img/muhallabia.jpg",
+  "auteur": "Jktab",
+  "licentie": "CC BY-SA 4.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:Mhallabiyyeh_(Arabic_milk_pudding).jpg"
+ },
  "naan": {
   "src": "img/naan.jpg",
   "auteur": "snowpea&bokchoi",
@@ -1401,6 +1419,12 @@ window.FOTOS = {
   "auteur": "Gunawan Kartapranata",
   "licentie": "CC BY-SA 3.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Pecel_Solo.JPG"
+ },
+ "pindasoep": {
+  "src": "img/pindasoep.jpg",
+  "auteur": "Londonsista",
+  "licentie": "CC BY-SA 3.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:Fufu.jpg"
  },
  "pita-pan": {
   "src": "img/pita-pan.jpg",

@@ -1153,5 +1153,94 @@ RECEPTEN.push(
   ],
   tips: ['De vla is dun, eerder een dikke saus dan vla uit een pak. Zo hoort het; in de koelkast wordt hij nog iets dikker.', 'Is de vla toch gaan schiften (kleine korreltjes)? Giet hem meteen in een hoge beker en zet er 20 seconden de staafmixer in, dan is hij weer glad.', 'De wolken zakken in als ze te lang pocheren. Twee minuten in totaal is genoeg; ze garen vanbinnen nog even na.', 'Een spoor eigeel in het eiwit en het wordt niet stijf. Splits de eieren een voor een boven een kopje.'],
   alt: ['Geen vanillestokje: roer 2 zakjes vanillesuiker (16 g) door de melk en neem 15 g minder suiker in de vla.', 'Met karamel, zoals de Franse île flottante: smelt 50 g suiker met 1 el water in een steelpan tot hij goudbruin is en sprenkel hem in draadjes over de wolken.', 'Strooi er 20 g geroosterd amandelschaafsel of een beetje cacaopoeder over.']
+},
+{
+  id: 'stifado', toegevoegd: '2026-12-01', naam: 'Stifado (Griekse runderstoof met sjalotjes)',
+  ook: ['stifado', 'stifádo', 'stifatho', 'beef stifado', 'griekse stoofpot', 'griekse runderstoof', 'griekse stoof met kaneel', 'rundvlees met sjalotjes', 'stoofvlees met sjalotjes', 'stoofvlees met kaneel'],
+  keuken: 'Grieks', soort: 'Hoofdgerecht',
+  tijd: 40, wacht: '2½ uur stoven', pers: 4, niveau: 'Gemiddeld', vega: false,
+  intro: 'Het zondagse stoofvlees van Griekenland: grote stukken rundvlees die tweeënhalf uur zachtjes stoven in rode wijn en tomaat met kaneel, kruidnagel en laurier, met een berg hele sjalotjes die zoet en zacht worden maar heel blijven. De saus is dik, glanzend en een beetje zoetzuur. Een weekendgerecht dat zichzelf maakt zodra het op het vuur staat.',
+  gerei: [
+    { tool: 'braadpan', tekst: 'Dutch oven of zware braadpan (minimaal 4 liter) met deksel' },
+    { tool: 'rijstkoker', tekst: 'Rijstkoker of pan met deksel voor de rijst' }
+  ],
+  ingr: [
+    { n: 'rijst', q: 300, u: 'g' },
+    { kop: 'Stoof' },
+    { n: 'runderstoofvlees', q: 1000, u: 'g', x: 'riblappen of sukadelappen, in stukken van 4 cm' },
+    { n: 'olijfolie', q: 4, u: 'el' },
+    { n: 'sjalot', p: 'sjalotten', q: 16, u: 'st', x: 'kleine, heel en gepeld (ca. 500 g)' },
+    { n: 'ui', p: 'uien', q: 1, u: 'st', x: 'gesnipperd' },
+    { n: 'knoflook', q: 4, u: 'teen', x: 'fijngehakt' },
+    { n: 'tomatenpuree', q: 2, u: 'el' },
+    { n: 'rode wijn', q: 250, u: 'ml', x: 'droog, zoals merlot of cabernet' },
+    { n: 'rode wijnazijn', q: 2, u: 'el' },
+    { n: 'tomatenblokjes', q: 400, u: 'g', x: 'uit blik' },
+    { n: 'water', q: 250, u: 'ml' },
+    { n: 'kaneelstokje', p: 'kaneelstokjes', q: 1, u: 'st' },
+    { n: 'kruidnagel', p: 'kruidnagels', q: 4, u: 'st' },
+    { n: 'laurierblad', p: 'laurierbladen', q: 2, u: 'st' },
+    { n: 'gedroogde oregano', q: 1, u: 'tl' },
+    { n: 'suiker', q: 1, u: 'tl' },
+    { n: 'zout', q: 1.5, u: 'tl' },
+    { n: 'zwarte peper', q: 1, u: 'tl', x: 'versgemalen' }
+  ],
+  stappen: [
+    { kop: 'Stoof', t: 'Leg de sjalotjes 2 minuten in een kom met heet water uit de waterkoker. Snijd het worteleindje eraf en knijp ze uit hun velletje. Laat ze heel.', min: 5 },
+    { t: 'Dep het vlees droog met keukenpapier en bestrooi het met de helft van het zout en de peper. Verhit 2 el olie in de Dutch oven op middelhoog vuur en bak het vlees in twee keer rondom bruin, 5 minuten per keer. Schep het uit de pan.', min: 10 },
+    { t: 'Doe de rest van de olie en de sjalotjes in de pan en bak ze 5 minuten, tot ze rondom goudbruin zijn. Schep ze uit de pan en zet ze apart.', min: 5 },
+    { t: 'Bak de ui 4 minuten zachtjes in dezelfde pan. Bak de knoflook en de tomatenpuree 1 minuut mee, tot het geurt.', min: 5 },
+    { t: 'Giet de wijn en de azijn erbij en schraap met een houten lepel het aanbaksel van de bodem los. Laat 2 minuten flink koken.', min: 2 },
+    { t: 'Doe het vlees met het sap terug, met de tomatenblokjes, het water, het kaneelstokje, de kruidnagels, de laurier, de oregano, de suiker en de rest van het zout. Breng aan de kook, leg de deksel erop en zet het vuur zo laag dat het net tikt. Laat 1½ uur stoven; roer af en toe.', min: 90 },
+    { t: 'Leg de sjalotjes tussen het vlees en duw ze onder de saus. Stoof nog 1 uur, de laatste 15 minuten zonder deksel, tot het vlees met een vork uit elkaar valt en de saus dik is en glanst. Roer voorzichtig, dan blijven de sjalotjes heel. Wordt de saus te droog, doe er dan 100 ml water bij.', min: 60 },
+    { t: 'Kook intussen de rijst in de rijstkoker of volgens de verpakking.' },
+    { t: 'Vis het kaneelstokje, de laurier en de kruidnagels eruit en proef op zout en peper. Schep de stifado over de rijst.' }
+  ],
+  tips: ['Doe de sjalotjes pas na anderhalf uur bij het vlees. Gaan ze er meteen in, dan vallen ze uit elkaar; nu worden ze zoet en zacht maar blijven ze heel, en dat hoort bij stifado.', 'Tel de kruidnagels als je ze erin doet, dan weet je hoeveel je er later uit moet vissen. Erop bijten is niet lekker.', 'Net als elke stoof is stifado een dag later nog lekkerder. Hij kan ook goed de vriezer in.'],
+  alt: ['Met een zak zilveruitjes uit de diepvries (450 g) in plaats van sjalotjes: dan hoef je niets te pellen. Bak ze bevroren 5 minuten aan.', 'Zonder wijn: neem 250 ml runderbouillon en 1 el extra azijn.', 'In Griekenland eten ze het ook met orzo (kritharaki), met friet of gewoon met brood om de saus op te dippen.', 'In de slowcooker: bak vlees, sjalotjes en ui aan zoals hierboven en laat alles met de helft van het water 7 uur op laag garen.']
+},
+{
+  id: 'kip-citroen-olijven', toegevoegd: '2026-12-01', naam: 'Kip met ingelegde citroen en olijven (djej mqualli)',
+  ook: ['djej mqualli', 'djaj mqualli', 'mqualli', 'kip tajine met citroen', 'tajine met citroen en olijven', 'kip met olijven', 'kip met citroen en olijven', 'marokkaanse citroenkip', 'chicken tagine with preserved lemon', 'kip met ingelegde citroen'],
+  keuken: 'Marokkaans', soort: 'Hoofdgerecht',
+  tijd: 25, wacht: '50 minuten stoven', pers: 4, niveau: 'Makkelijk', vega: false,
+  intro: 'De bekendste kip van Marokko: kippenbouten die zachtjes stoven met geraspte ui, gember, kurkuma en verse kruiden, tot de saus goudgeel en dik is. Op het eind gaan er reepjes ingelegde citroen en groene olijven in, zout, zuur en een beetje bitter. Je doopt er brood in, zoals in Marokko.',
+  gerei: [
+    { tool: 'braadpan', tekst: 'Dutch oven of brede braadpan met deksel', of: 'Een echte tajine van aardewerk kan ook, op een sudderplaatje op laag vuur.' }
+  ],
+  ingr: [
+    { kop: 'Kip' },
+    { n: 'kippenpoten', q: 1200, u: 'g', x: '4 stuks, in dij en drumstick gesneden, met vel' },
+    { n: 'ui', p: 'uien', q: 2, u: 'st', x: 'geraspt of heel fijn gesnipperd' },
+    { n: 'knoflook', q: 4, u: 'teen', x: 'geperst of fijngehakt' },
+    { n: 'gemberpoeder', q: 1, u: 'tl', x: 'gemalen gember' },
+    { n: 'kurkuma', q: 1, u: 'tl', x: 'gemalen' },
+    { n: 'zwarte peper', q: 1, u: 'tl', x: 'versgemalen' },
+    { n: 'saffraan', q: 1, u: 'snuf', x: 'mag ook weg; de kurkuma geeft al kleur', opt: true },
+    { n: 'verse koriander', q: 15, u: 'g', x: 'fijngehakt' },
+    { n: 'verse peterselie', q: 15, u: 'g', x: 'fijngehakt' },
+    { n: 'olijfolie', q: 3, u: 'el' },
+    { n: 'roomboter', q: 20, u: 'g' },
+    { n: 'zout', q: 0.5, u: 'tl' },
+    { n: 'water', q: 400, u: 'ml' },
+    { kop: 'Citroen en olijven' },
+    { n: 'ingelegde citroen', p: 'ingelegde citroenen', q: 2, u: 'st', x: 'uit een pot; zie Alternatieven als je ze niet hebt' },
+    { n: 'groene olijven', q: 150, u: 'g', x: 'zonder pit, uitgelekt; niet gevuld' },
+    { n: 'citroen', p: 'citroenen', q: 0.5, u: 'st', x: 'het sap' },
+    { kop: 'Erbij' },
+    { n: 'Turks brood', q: 1, u: 'st', x: 'of Marokkaans platbrood (khobz), of couscous' }
+  ],
+  stappen: [
+    { kop: 'Kip', t: 'Meng in de Dutch oven de ui, knoflook, gember, kurkuma, peper, de saffraan als je die gebruikt, de olie, het zout en de helft van de koriander en peterselie. Wentel de kip erdoor tot hij helemaal geel is. Heb je tijd, laat hem dan 30 minuten staan; overslaan mag ook.' },
+    { t: 'Zet de pan op middelhoog vuur en doe de boter erbij. Bak de kip 10 minuten, en keer hem halverwege, tot de ui zacht is en de kip rondom goudgeel.', min: 10 },
+    { t: 'Giet het water erbij, breng aan de kook en leg de deksel erop. Zet het vuur laag en laat 40 minuten stoven. Keer de kip halverwege.', min: 40 },
+    { kop: 'Citroen en olijven', t: 'Snijd de ingelegde citroenen in vieren. Schraap het zachte vruchtvlees eruit en doe dat in de pan; snijd de schil in reepjes. Spoel de olijven kort af, dan zijn ze minder zout.' },
+    { t: 'Doe de citroenschil en de olijven bij de kip en laat zonder deksel nog 10 minuten zachtjes koken, tot de saus dik is en de kip bijna van het bot valt.', min: 10 },
+    { t: 'Roer het citroensap en de rest van de kruiden erdoor. Proef pas nu op zout: de citroen en de olijven zijn al zout.' },
+    { kop: 'Erbij', t: 'Schep de kip met de saus, de citroen en de olijven op een schaal en eet hem met brood, dat je in de saus doopt.' }
+  ],
+  tips: ['De schil van ingelegde citroen eet je gewoon mee: hij is zacht en zout-zuur. Het vruchtvlees is erg zout; dat smelt in de saus.', 'Geraspte ui valt helemaal weg in de saus en maakt hem dik en zoet. Rasp hem op de grove kant van een rasp.', 'Kip met bot en vel blijft sappig en geeft de saus meer smaak dan filet.'],
+  alt: ['Geen ingelegde citroen? Snel zelf maken: snijd 1 citroen in dunne plakjes, kook ze 10 minuten in 200 ml water met 1 el zout en 1 tl suiker en giet af. Doe ze in stap 5 in de pan zoals de echte.', 'Met kippendijfilet (700 g, in grote stukken): stoof dan 20 minuten in plaats van 40.', 'Met paarse of zwarte olijven kan ook; in Marokko gebruiken ze vaak de lichtpaarse.'],
+  bij: ['zaalouk']
 }
 );
