@@ -1157,5 +1157,89 @@ RECEPTEN.push(
   ],
   tips: ['De suiker in het gehakt karamelliseert op de grill. Die donkere randjes horen erbij en geven de rokerige smaak van de houtskool in Hanoi.', 'De dipsaus lijkt veel en slap, maar dat hoort: het is half saus, half bouillon, en je lepelt hem op het eind uit de kom.', 'Het gehakt kun je een dag van tevoren kruiden; de balletjes worden er alleen maar lekkerder van.'],
   alt: ['Met kipgehakt kan ook; doe er dan 1 el olie door, want het is magerder.', 'Met citroengras, zoals in het zuiden van Vietnam: kneed 1 stengel heel fijn gehakt citroengras door het gehakt.', 'In Hanoi liggen er ook dunne plakjes gegrild varkensvlees in de kom. Marineer daarvoor 200 g dunne reepjes varkensschouder mee in dezelfde kruiden en grill ze 3 minuten.']
+},
+{
+  id: 'bangers-and-mash', toegevoegd: '2026-12-01', naam: 'Bangers and mash (worst met puree en uienjus)',
+  ook: ['bangers and mash', 'bangers & mash', 'bangers', 'sausage and mash', 'worst met puree', 'worstjes met puree', 'braadworst met puree', 'engelse worstjes', 'uienjus', 'onion gravy'],
+  keuken: 'Brits', soort: 'Hoofdgerecht',
+  tijd: 45, pers: 4, niveau: 'Makkelijk', vega: false,
+  intro: 'Het pubeten van Engeland: dikke, sappige worsten op een berg romige aardappelpuree, met een donkere jus van langzaam gebakken uien eroverheen en doperwten ernaast. De uien bakken een kwartier tot ze zoet en bruin zijn; dat maakt de jus.',
+  gerei: [
+    { tool: 'koekenpan', tekst: 'Koekenpan voor de worst', of: 'Of de airfryer: 14 minuten op 180 °C, halverwege keren.' },
+    { tool: 'kookpan', tekst: 'Grote kookpan voor de aardappelen, een kleine voor de erwten en een steelpan voor de jus' }
+  ],
+  ingr: [
+    { kop: 'Uienjus' },
+    { n: 'roomboter', q: 25, u: 'g' },
+    { n: 'ui', p: 'uien', q: 3, u: 'st', x: 'in dunne halve ringen' },
+    { n: 'bruine suiker', q: 1, u: 'tl' },
+    { n: 'bloem', q: 1, u: 'el' },
+    { n: 'runderbouillon', q: 400, u: 'ml' },
+    { n: 'worcestershiresaus', q: 1, u: 'el' },
+    { n: 'tijm', q: 0.5, u: 'tl', x: 'gedroogd' },
+    { kop: 'Puree' },
+    { n: 'kruimige aardappelen', q: 1200, u: 'g', x: 'geschild, in gelijke stukken' },
+    { n: 'roomboter', q: 50, u: 'g' },
+    { n: 'melk', q: 150, u: 'ml', x: 'warm' },
+    { n: 'mosterd', q: 1, u: 'tl', x: 'mag ook weg', opt: true },
+    { n: 'zout' },
+    { n: 'zwarte peper' },
+    { kop: 'Worst' },
+    { n: 'braadworst', p: 'braadworsten', q: 4, u: 'st', x: 'ca. 125 g per stuk; of 8 dunne slagersworstjes' },
+    { n: 'zonnebloemolie', q: 1, u: 'el' },
+    { kop: 'Erbij' },
+    { n: 'doperwten', q: 450, u: 'g', x: 'uit de diepvries' },
+    { n: 'roomboter', q: 10, u: 'g' }
+  ],
+  stappen: [
+    { kop: 'Uienjus', t: 'Smelt de boter in de steelpan op middelhoog vuur. Doe de ui, de bruine suiker en een snuf zout erin en bak 20 minuten op laag tot middelhoog vuur, tot de ui zacht, zoet en goudbruin is. Roer af en toe; wordt hij te donker, zet het vuur dan lager.', min: 20 },
+    { kop: 'Puree', t: 'Zet de aardappelen tegelijk op in de kookpan met water en zout en kook ze in 20 minuten gaar.', min: 20, stoom: 'de aardappelen 25 minuten' },
+    { kop: 'Worst', t: 'Verhit intussen de olie in de koekenpan op middelhoog vuur. Leg de worsten erin, zet het vuur iets lager en bak ze 15 à 18 minuten rondom bruin en gaar. Keer ze vaak en prik er niet in, dan blijven ze sappig.', min: 18 },
+    { kop: 'Uienjus', t: 'Strooi de bloem over de uien en roer 1 minuut. Giet de bouillon er in drie keer bij en roer na elke keer glad. Roer de worcestershiresaus en de tijm erdoor en laat 5 minuten zachtjes koken, tot de jus dik genoeg is om de lepel te bedekken. Proef op zout en peper.', min: 6 },
+    { kop: 'Erbij', t: 'Kook de doperwten 3 minuten in water met zout, giet af en schep de boter erdoor.', min: 3 },
+    { kop: 'Puree', t: 'Giet de aardappelen af en laat ze 2 minuten uitdampen in de pan. Stamp ze fijn met de boter en voeg al stampend de warme melk toe, tot de puree glad en romig is. Roer de mosterd erdoor en breng op smaak met zout en peper.' },
+    { t: 'Schep een berg puree op elk bord, leg de worst erop, schenk de uienjus erover en leg de erwten ernaast.' }
+  ],
+  tips: ['De uien zijn het geheim: neem er echt 20 minuten voor. Snel op hoog vuur worden ze bitter in plaats van zoet.', 'Bak de worst op niet te hoog vuur. Te heet en hij barst open en wordt droog voordat hij vanbinnen gaar is.', 'Giet het bakvet van de worst bij de jus; dat geeft extra smaak.'],
+  alt: ['Uit de airfryer: leg de worsten zonder olie in de mand en bak ze 14 minuten op 180 °C; keer ze halverwege.', 'Met een scheut donker bier (100 ml) in plaats van een deel van de bouillon, zoals in veel pubs.', 'Met mushy peas, zoals bij fish and chips: kook de erwten 5 minuten en stamp ze grof met de boter en een kneepje citroen.']
+},
+{
+  id: 'pindasoep', toegevoegd: '2026-12-01', naam: 'Pindasoep met tomtom (Surinaamse pindasoep met kip)',
+  ook: ['pindasoep', 'pinda soep', 'pindasoep met tomtom', 'pindasoep met kip', 'surinaamse pindasoep', 'pinda tomtom', 'tomtom', 'tom tom', 'peanut soup'],
+  keuken: 'Surinaams', soort: 'Soep',
+  tijd: 35, wacht: '40 minuten trekken', pers: 4, niveau: 'Gemiddeld', vega: false, pit: 1,
+  intro: 'Een romige, hartige soep van kippenbouillon en pindakaas, met stukjes kip en een hele madame jeanette voor de geur. In Suriname eet je hem met tomtom: stevige balletjes van gekookte en fijngestampte groene bakbanaan die in de soep drijven. Een soep die een hele maaltijd is.',
+  gerei: [
+    { tool: 'braadpan', tekst: 'Grote soeppan of Dutch oven (minimaal 4 liter)' },
+    { tool: 'kookpan', tekst: 'Kookpan voor de bakbanaan, en een stamper' }
+  ],
+  ingr: [
+    { kop: 'Soep' },
+    { n: 'kippenpoten', q: 800, u: 'g', x: 'of 4 kippendijen met bot' },
+    { n: 'kippenbouillon', q: 1500, u: 'ml' },
+    { n: 'ui', p: 'uien', q: 1, u: 'st', x: 'gesnipperd' },
+    { n: 'knoflook', q: 3, u: 'teen', x: 'fijngehakt' },
+    { n: 'tomaat', p: 'tomaten', q: 1, u: 'st', x: 'in blokjes' },
+    { n: 'laurierblad', p: 'laurierbladen', q: 2, u: 'st' },
+    { n: 'madame jeanette', p: 'madame jeanettes', q: 1, u: 'st', x: 'heel, of 1 tl sambal' },
+    { n: 'pindakaas', q: 250, u: 'g', x: 'naturel, zonder stukjes; liefst 100% pinda' },
+    { n: 'verse selderij', q: 15, u: 'g', x: 'bladselderij (soepselderij), fijngesneden' },
+    { n: 'zout' },
+    { n: 'zwarte peper' },
+    { kop: 'Tomtom' },
+    { n: 'bakbanaan', p: 'bakbananen', q: 2, u: 'st', x: 'groen en hard, dus onrijp' },
+    { n: 'zout', q: 1, u: 'tl' }
+  ],
+  stappen: [
+    { kop: 'Soep', t: 'Doe de kip met de bouillon, ui, knoflook, tomaat, laurier en de hele madame jeanette in de soeppan (niet insnijden). Breng aan de kook, schep het schuim eraf en laat met de deksel half op de pan 40 minuten zachtjes trekken.', min: 40 },
+    { kop: 'Tomtom', t: 'Snijd intussen de uiteinden van de bakbananen af en maak met een mes een snee in de lengte door de schil. Trek de schil eraf (groene bakbanaan is taai, wrik met je duim onder de schil). Snijd ze in stukken van 4 cm.' },
+    { t: 'Kook de bakbanaan in ruim water met 1 tl zout in 20 à 25 minuten heel zacht; een vork moet er zonder moeite in gaan.', min: 25 },
+    { t: 'Giet af en stamp de bakbanaan meteen heet fijn met de stamper tot een glad, stevig en een beetje plakkerig deeg. Hoe langer je stampt, hoe gladder. Maak met natte handen balletjes zo groot als een walnoot en leg ze op een bord.', min: 10 },
+    { kop: 'Soep', t: 'Haal de kip uit de soep en laat hem even afkoelen. Pluk het vlees in stukjes van het bot; vel en botten mogen weg. Vis de madame jeanette eruit en leg hem apart.', min: 5 },
+    { t: 'Roer in een kom de pindakaas glad met een paar soeplepels hete bouillon en giet dat in de pan. Laat de soep 10 minuten zachtjes koken. Roer vaak en schraap over de bodem, want pindakaas brandt snel aan.', min: 10 },
+    { t: 'Doe de kip terug en leg de tomtom-balletjes erin. Laat 5 minuten trekken. Roer de selderij erdoor en proef op zout en peper. Wil je hem pittiger, leg de madame jeanette dan nog even terug.', min: 5 }
+  ],
+  tips: ['Zolang de madame jeanette heel blijft, geeft hij vooral geur en maar een beetje pit. Barst hij open, dan wordt de hele soep heel heet.', 'Tomtom moet je stampen terwijl de bakbanaan nog heet is; afgekoeld wordt hij korrelig. Is het deeg te droog om balletjes van te maken, stamp er dan 2 el soep door.', 'De soep dikt in als hij staat. Doe er bij het opwarmen een scheut water bij.'],
+  alt: ['Zonder tomtom: eet de soep met witte rijst of brood, of met roti.', 'Met kippendijfilet (500 g, in stukjes): laat de bouillon met de groente 20 minuten trekken en gaar de kip de laatste 15 minuten mee.', 'Met zoutvlees, zoals in Suriname vaak: kook 200 g zoutvlees 15 minuten in water om het te ontzouten en trek het in blokjes mee met de kip. Zout dan pas op het eind.']
 }
 );

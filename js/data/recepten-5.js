@@ -259,5 +259,37 @@ RECEPTEN.push(
   ],
   tips: ['Doop brood in het sap onderin de schaal; in Griekenland heet dat papara.'],
   alt: ['Geen feta? Gebruik blokjes geitenkaas of halloumi uit de grillpan.']
+},
+{
+  id: 'muhallabia', toegevoegd: '2026-12-01', naam: 'Muhallabia (melkpudding met rozenwater en pistache)',
+  ook: ['muhallabia', 'muhallebi', 'mahallebi', 'mahalabia', 'mhalabia', 'malabi', 'melkpudding', 'rozenwaterpudding', 'arabische pudding', 'libanese pudding', 'pudding met pistache'],
+  keuken: 'Midden-Oosters', soort: 'Dessert',
+  tijd: 15, wacht: '3 uur opstijven', pers: 4, niveau: 'Makkelijk', vega: true,
+  intro: 'Het toetje van Libanon tot Egypte: een zachte, koele pudding van melk en room, gebonden met maïzena en geparfumeerd met een vleugje rozenwater, met gehakte pistache en een draadje honing erover. In tien minuten gekookt; de koelkast doet de rest.',
+  gerei: [
+    { tool: 'kookpan', tekst: 'Steelpan met een dikke bodem, een garde en 4 glaasjes of schaaltjes', of: 'Een gewone kookpan kan ook, maar roer dan extra goed over de bodem.' }
+  ],
+  ingr: [
+    { kop: 'Pudding' },
+    { n: 'melk', q: 750, u: 'ml', x: 'volle melk' },
+    { n: 'slagroom', q: 250, u: 'ml' },
+    { n: 'maïzena', q: 60, u: 'g' },
+    { n: 'suiker', q: 80, u: 'g' },
+    { n: 'zout', q: 1, u: 'snuf' },
+    { n: 'rozenwater', q: 1, u: 'el', x: 'of oranjebloesemwater' },
+    { kop: 'Erover' },
+    { n: 'pistachenoten', q: 30, u: 'g', x: 'ongezouten en gepeld, grof gehakt' },
+    { n: 'honing', q: 2, u: 'el', opt: true }
+  ],
+  stappen: [
+    { kop: 'Pudding', t: 'Roer in een kom de maïzena met een scheut van de koude melk (ongeveer 150 ml) glad, zonder klontjes.' },
+    { t: 'Verwarm de rest van de melk met de slagroom, de suiker en het zout in de steelpan op middelhoog vuur tot het dampt en er belletjes langs de rand komen.', min: 5 },
+    { t: 'Roer de maïzena nog even door en giet hem al roerend met de garde in de pan. Blijf roeren en schraap over de bodem, 4 à 5 minuten, tot de pudding begint te borrelen en dik is als vla. Laat hem nog 1 minuut zachtjes doorkoken, dan proef je de maïzena niet meer.', min: 6 },
+    { t: 'Haal de pan van het vuur en roer het rozenwater erdoor. Proef: wil je meer, doe er dan druppel voor druppel bij. Te veel smaakt naar zeep.' },
+    { t: 'Verdeel de pudding over de glaasjes. Laat ze 15 minuten afkoelen, dek ze af en zet ze minstens 3 uur in de koelkast, tot de pudding stevig is.', min: 180 },
+    { kop: 'Erover', t: 'Strooi vlak voor het eten de pistache erover en sprenkel er eventueel wat honing over.' }
+  ],
+  tips: ['Rozenwater is sterk en het ene merk is sterker dan het andere. Begin met 1 el; je kunt altijd meer toevoegen, niet minder.', 'Dek de glaasjes pas af als ze afgekoeld zijn, anders druppelt er condens op de pudding.', 'Blijf roeren zodra de maïzena erin zit. Laat je de pan even staan, dan brandt de bodem aan en zitten er klontjes in.'],
+  alt: ['Met oranjebloesemwater in plaats van rozenwater, of de helft van elk.', 'Zonder rozenwater: kook een opengesneden vanillestokje of 2 zakjes vanillesuiker mee en strooi er kaneel over, zoals de Turkse muhallebi.', 'Met 1 l melk en geen room: dan is hij lichter en iets minder romig.']
 }
 );

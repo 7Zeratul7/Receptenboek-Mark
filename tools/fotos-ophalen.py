@@ -222,6 +222,10 @@ ARTIKELEN = {
     'iskender-kebab': 'İskender kebap', 'leche-frita': 'Leche frita',
     # 1.109.0
     'kibbeling': 'Kibbeling',
+    # 1.110.0
+    # stifado: Wikipedia 'Stifado' heeft alleen een foto van een gedekte Griekse tafel, dus tegeltje
+    'kip-citroen-olijven': 'Chicken tagine', 'bangers-and-mash': 'Bangers and mash',
+    'pindasoep': 'Peanut soup', 'muhallabia': 'Muhallebi',
 }
 
 VRIJ = re.compile(r'^(cc0|public domain|pd|cc by(-sa)? [\d.]+)', re.I)

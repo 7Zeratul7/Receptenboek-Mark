@@ -73,6 +73,8 @@ window.PRIJSKOPPELING = {
   'waterkers': { geen: true },
   'limoen': { niet: ['sap', 'blad'] },
   'bakbanaan': {},
+  'ingelegde citroen': { geen: true },
+  'rozenwater': { niet: ['micellair', 'reinigingswater', 'garnier', 'toner', 'gezicht', 'make-up'] },
   'blauwe bessen': { niet: ['jam', 'yoghurt', 'muffin'] },
   'bosvruchten': { niet: ['sorbet', 'sorbetijs', 'ijsjes', 'ijs', 'coolbest', 'fruitontbijt', 'drink', 'roosvicee', 'multivit', 'yoghurt', 'karnemelk', 'kwark', 'jam', 'thee', 'siroop'] },
   'dadels': {},
