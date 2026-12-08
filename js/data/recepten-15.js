@@ -1242,5 +1242,54 @@ RECEPTEN.push(
   tips: ['De schil van ingelegde citroen eet je gewoon mee: hij is zacht en zout-zuur. Het vruchtvlees is erg zout; dat smelt in de saus.', 'Geraspte ui valt helemaal weg in de saus en maakt hem dik en zoet. Rasp hem op de grove kant van een rasp.', 'Kip met bot en vel blijft sappig en geeft de saus meer smaak dan filet.'],
   alt: ['Geen ingelegde citroen? Snel zelf maken: snijd 1 citroen in dunne plakjes, kook ze 10 minuten in 200 ml water met 1 el zout en 1 tl suiker en giet af. Doe ze in stap 5 in de pan zoals de echte.', 'Met kippendijfilet (700 g, in grote stukken): stoof dan 20 minuten in plaats van 40.', 'Met paarse of zwarte olijven kan ook; in Marokko gebruiken ze vaak de lichtpaarse.'],
   bij: ['zaalouk']
+},
+{
+  id: 'toltott-kaposzta', toegevoegd: '2026-12-08', naam: 'Töltött káposzta (Hongaarse koolrolletjes met zuurkool)',
+  ook: ['töltött káposzta', 'toltott kaposzta', 'gevulde kool', 'koolrolletjes', 'koolrollen', 'gevulde koolbladeren', 'hongaarse koolrolletjes', 'kohlrouladen', 'sarma', 'golabki', 'gołąbki', 'cabbage rolls', 'stuffed cabbage', 'koolrolletjes met zuurkool'],
+  keuken: 'Hongaars', soort: 'Hoofdgerecht',
+  tijd: 60, wacht: '2 uur stoven', pers: 4, niveau: 'Gemiddeld', vega: false,
+  intro: 'Het winterfeestgerecht van Hongarije: koolbladeren opgerold om gekruid varkensgehakt met rijst en paprikapoeder, die twee uur zachtjes stoven op een bed van zuurkool met plakjes rookworst. De rolletjes worden zacht en sappig, de zuurkool zoetzuur en rood van de paprika, en er gaat een flinke lepel zure room op. Het oprollen is even werk; daarna doet de pan de rest.',
+  gerei: [
+    { tool: 'kookpan', tekst: 'Grote kookpan (minimaal 5 liter) om de kool in te koken, en een schuimspaan' },
+    { tool: 'braadpan', tekst: 'Dutch oven of brede braadpan (24 à 28 cm, minimaal 4 liter) met deksel', of: 'Een grote kookpan met deksel werkt ook; leg de rolletjes dan in twee lagen.' }
+  ],
+  ingr: [
+    { kop: 'Kool' },
+    { n: 'witte kool', q: 1, u: 'st', x: 'een hele, ca. 1,2 kg, of savooiekool (die buigt makkelijker)' },
+    { kop: 'Vulling' },
+    { n: 'varkensgehakt', q: 500, u: 'g', x: 'of half-om-half gehakt' },
+    { n: 'rijst', q: 100, u: 'g', x: 'ongekookt, gewone witte rijst, afgespoeld' },
+    { n: 'ui', p: 'uien', q: 1, u: 'st', x: 'fijngesnipperd' },
+    { n: 'knoflook', q: 2, u: 'teen', x: 'fijngehakt of geperst' },
+    { n: 'ei', p: 'eieren', q: 1, u: 'st' },
+    { n: 'paprikapoeder', q: 1, u: 'el', x: 'edelzoet' },
+    { n: 'zout', q: 1.5, u: 'tl' },
+    { n: 'zwarte peper', q: 1, u: 'tl', x: 'versgemalen' },
+    { kop: 'Stoof' },
+    { n: 'zuurkool', q: 500, u: 'g', x: 'vers of uit een zak, uitgelekt; even afgespoeld als je hem minder zuur wilt' },
+    { n: 'rookworst', p: 'rookworsten', q: 1, u: 'st', x: 'ca. 275 g, in plakjes van 1 cm; in Hongarije is het gerookte kolbász' },
+    { n: 'zonnebloemolie', q: 1, u: 'el' },
+    { n: 'tomatenpuree', q: 2, u: 'el' },
+    { n: 'paprikapoeder', q: 2, u: 'tl', x: 'edelzoet' },
+    { n: 'gerookt paprikapoeder', q: 1, u: 'tl' },
+    { n: 'laurierblad', p: 'laurierbladen', q: 2, u: 'st' },
+    { n: 'water', q: 600, u: 'ml' },
+    { kop: 'Erbij' },
+    { n: 'zure room', q: 250, u: 'ml' },
+    { n: 'brood', q: 4, u: 'plak', x: 'stevig brood om de saus op te deppen', opt: true }
+  ],
+  stappen: [
+    { kop: 'Kool', t: 'Breng een grote pan water met een flinke schep zout aan de kook. Snijd met een puntig mes rondom de harde stronk een kegel uit de kool, zodat de bladeren los kunnen.', min: 10 },
+    { t: 'Laat de kool met de stronkkant naar beneden in het kokende water zakken. Na 3 à 4 minuten laten de buitenste bladeren los: trek ze met een vork en een tang voorzichtig van de kool en leg ze in een vergiet. Ga zo door tot je 12 mooie grote bladeren hebt. Laat ze afkoelen.', min: 15 },
+    { t: 'Snijd met een klein mes de dikke nerf onderaan elk blad plat, zonder door het blad te snijden; dan rolt het makkelijk. Snijd de rest van de kool in reepjes.', min: 5 },
+    { kop: 'Vulling', t: 'Meng in een kom het gehakt met de rijst, ui, knoflook, het ei, het paprikapoeder, zout en peper. Kneed het 1 minuut goed door met je handen.', min: 5, km: 'menghaak, 1 minuut op stand 1.' },
+    { t: 'Leg een blad met de nerf naar je toe, schep er een flinke eetlepel vulling (ca. 60 g) op het onderste deel en rol het één keer op. Vouw de zijkanten naar binnen en rol het verder op tot een stevig pakketje. Maak zo 12 rolletjes. Is een blad te klein, leg er dan een stukje van een ander blad overheen.', min: 15 },
+    { kop: 'Stoof', t: 'Verhit de olie in de Dutch oven op middelhoog vuur en bak de plakjes rookworst 3 minuten, tot ze een randje krijgen. Haal de pan van het vuur.', min: 3 },
+    { t: 'Meng de zuurkool met de reepjes kool. Leg de helft over de worst in de pan. Zet de rolletjes er dicht tegen elkaar op, met de naad naar beneden, en leg de rest van de zuurkool erover. Steek de laurierbladeren ertussen.' },
+    { t: 'Roer in een maatbeker het water met de tomatenpuree en beide soorten paprikapoeder glad en giet het over de kool; de rolletjes moeten bijna onder staan. Breng aan de kook, leg de deksel erop en zet het vuur zo laag dat het net tikt. Laat 2 uur stoven, zonder te roeren: schud de pan hooguit af en toe.', min: 120 },
+    { t: 'Prik in een rolletje: de rijst moet zacht zijn. Proef het vocht op zout. Schep de rolletjes met zuurkool, worst en een beetje vocht op borden en leg er een flinke lepel zure room op. Eet er eventueel brood bij.' }
+  ],
+  tips: ['Breekt een blad als je het van de kool trekt, kook de kool dan nog een minuut. Laten de binnenste bladeren niet los, haal de kool dan uit het water en snijd een nieuwe laag van de stronk weg.', 'Roer niet in de pan, anders gaan de rolletjes open. De naad naar beneden en dicht tegen elkaar houdt ze dicht.', 'Net als elke stoof is töltött káposzta een dag later lekkerder. In Hongarije maken ze een hele pan voor de feestdagen en warmen ze hem dagen op. Hij kan ook goed de vriezer in.'],
+  alt: ['Met savooiekool: de bladeren zijn soepeler en hoeven maar 2 minuten te koken, maar zijn kleiner. Neem er dan 16.', 'In de slowcooker: leg alles in laagjes zoals hierboven, met 400 ml water, en laat 6 uur op laag garen.', 'Zonder rookworst: leg er 4 plakjes ontbijtspek in reepjes onder, of laat hem weg en doe er 1 tl karwijzaad bij.']
 }
 );

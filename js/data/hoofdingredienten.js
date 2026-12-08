@@ -374,5 +374,10 @@ window.HOOFD = {
   'kip-citroen-olijven': ['kip', 'ingelegde citroen', 'olijven'],
   'bangers-and-mash': ['braadworst', 'aardappelpuree', 'uienjus', 'doperwten'],
   pindasoep: ['kip', 'pindakaas', 'bakbanaan'],
-  muhallabia: ['melk', 'room', 'pistache']
+  muhallabia: ['melk', 'room', 'pistache'],
+  'toltott-kaposzta': ['varkensgehakt', 'kool', 'zuurkool', 'rookworst'],
+  jjimdak: ['kip', 'aardappel', 'glasnoedels', 'wortel'],
+  'ga-kho-gung': ['kip', 'gember', 'rijst', 'paksoi'],
+  'arroz-con-pollo': ['kip', 'rijst', 'koriander', 'doperwten'],
+  'rote-grutze': ['rood fruit', 'vanillesaus']
 };

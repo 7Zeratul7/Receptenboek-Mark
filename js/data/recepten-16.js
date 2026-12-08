@@ -1241,5 +1241,46 @@ RECEPTEN.push(
   ],
   tips: ['Zolang de madame jeanette heel blijft, geeft hij vooral geur en maar een beetje pit. Barst hij open, dan wordt de hele soep heel heet.', 'Tomtom moet je stampen terwijl de bakbanaan nog heet is; afgekoeld wordt hij korrelig. Is het deeg te droog om balletjes van te maken, stamp er dan 2 el soep door.', 'De soep dikt in als hij staat. Doe er bij het opwarmen een scheut water bij.'],
   alt: ['Zonder tomtom: eet de soep met witte rijst of brood, of met roti.', 'Met kippendijfilet (500 g, in stukjes): laat de bouillon met de groente 20 minuten trekken en gaar de kip de laatste 15 minuten mee.', 'Met zoutvlees, zoals in Suriname vaak: kook 200 g zoutvlees 15 minuten in water om het te ontzouten en trek het in blokjes mee met de kip. Zout dan pas op het eind.']
+},
+{
+  id: 'ga-kho-gung', toegevoegd: '2026-12-08', naam: 'Gà kho gừng (Vietnamese karamelkip met gember)',
+  ook: ['ga kho gung', 'gà kho gừng', 'ga kho', 'gà kho', 'vietnamese karamelkip', 'karamelkip', 'kip in karamelsaus', 'gemberkip', 'kip met gember', 'caramel chicken', 'vietnamese caramel ginger chicken', 'kip met vissaus'],
+  keuken: 'Vietnamees', soort: 'Hoofdgerecht',
+  tijd: 35, pers: 4, niveau: 'Makkelijk', vega: false,
+  intro: 'Thuiskost uit Vietnam: stukjes kippendij die in een donkere karamel van suiker en vissaus sudderen met heel veel gember, tot de saus dik en kleverig om de kip zit. Zoet, zout en warm van de gember en zwarte peper. Met witte rijst en gestoomde paksoi is het een complete maaltijd.',
+  gerei: [
+    { tool: 'hapjespan', tekst: 'Hapjespan of koekenpan met deksel (28 cm)', of: 'Een wok of kleine Dutch oven werkt ook.' },
+    { tool: 'rijstkoker', tekst: 'Rijstkoker of pan met deksel voor de rijst, met stoommandje voor de paksoi' }
+  ],
+  ingr: [
+    { n: 'jasmijnrijst', q: 300, u: 'g' },
+    { kop: 'Kip' },
+    { n: 'kippendijfilet', q: 600, u: 'g', x: 'in stukken van 3 cm' },
+    { n: 'vissaus', q: 3, u: 'el' },
+    { n: 'zwarte peper', q: 1, u: 'tl', x: 'versgemalen, flink' },
+    { n: 'gember', q: 40, u: 'g', x: 'geschild, in dunne luciferreepjes' },
+    { n: 'sjalot', p: 'sjalotten', q: 3, u: 'st', x: 'in dunne ringen' },
+    { n: 'knoflook', q: 3, u: 'teen', x: 'fijngehakt' },
+    { n: 'zonnebloemolie', q: 1, u: 'el' },
+    { n: 'suiker', q: 3, u: 'el', x: 'gewone witte suiker, voor de karamel' },
+    { n: 'water', q: 150, u: 'ml' },
+    { n: 'donkere sojasaus', q: 1, u: 'tl', x: 'voor de kleur; mag ook weg' },
+    { n: 'lente-ui', p: 'lente-uien', q: 2, u: 'st', x: 'in ringetjes' },
+    { n: 'rode peper', p: 'rode pepers', q: 1, u: 'st', x: 'in ringetjes', opt: true },
+    { kop: 'Groente' },
+    { n: 'paksoi', q: 500, u: 'g', x: 'in de lengte gehalveerd of in vieren' },
+    { n: 'oestersaus', q: 1, u: 'el' }
+  ],
+  stappen: [
+    { kop: 'Kip', t: 'Meng de kip in een kom met 2 el vissaus en de zwarte peper en laat 15 minuten staan. Kook intussen de rijst in de rijstkoker of volgens de verpakking.', min: 15 },
+    { t: 'Doe de olie en de suiker in de koude hapjespan, met 1 el van het water. Zet het vuur op middelhoog en laat de suiker smelten zonder te roeren; draai de pan alleen af en toe rond. Na 4 à 5 minuten wordt hij koperbruin, de kleur van cola. Haal de pan dan direct van het vuur.', min: 5 },
+    { t: 'Doe de kip in de karamel; pas op, het spat en de karamel wordt even hard. Zet de pan terug op het vuur en schep om tot de karamel weer gesmolten is en de kip rondom bruin is, 3 minuten.', min: 3 },
+    { t: 'Doe de gember, sjalot en knoflook erbij en bak 1 minuut mee. Giet de rest van het water, de laatste el vissaus en de donkere sojasaus erbij. Breng aan de kook, leg de deksel erop en laat 10 minuten zachtjes sudderen.', min: 10 },
+    { t: 'Haal de deksel eraf en laat 5 minuten op middelhoog vuur inkoken; schep vaak om, tot de saus stroperig is en glanzend om de kip zit. Proef: te zoet, dan 1 tl vissaus erbij; te zout, dan 2 el water.', min: 5 },
+    { kop: 'Groente', t: 'Stoom intussen de paksoi 4 minuten in het stoommandje van je rijstkoker, of in een vergiet boven een pan kokend water met de deksel erop. Stomen is hier de eerste keuze: de paksoi blijft knapperig en fris naast de zoete saus. Liever koken? Blancheer hem 2 minuten in kokend water. Sprenkel de oestersaus erover.', min: 4, stoom: true },
+    { t: 'Strooi de lente-ui en eventueel de rode peper over de kip. Eet met rijst en paksoi en schep wat saus over de rijst.' }
+  ],
+  tips: ['Durf de karamel echt donker te laten worden: dat geeft de diepe, licht bittere smaak. Wordt hij zwart en ruikt hij verbrand, begin dan opnieuw; dat smaak je in het hele gerecht.', 'Kippendij blijft sappig in de saus; kipfilet wordt sneller droog. Neem je toch filet, laat dan 5 minuten korter sudderen.', 'Zoveel gember lijkt veel, maar in de karamel wordt hij zacht en zoet. Snijd hem dun, dan eet je hem gewoon mee.'],
+  alt: ['Met kipfilet in plaats van kippendijfilet: 5 minuten korter sudderen.', 'Met kant-en-klare karamel: geen goed idee, die is te zoet en niet bitter genoeg. 3 el bruine suiker zonder hem eerst te karamelliseren werkt wel, maar de saus wordt lichter van smaak.', 'Met broccoli of sperziebonen in plaats van paksoi: stoom ze 6 à 7 minuten.']
 }
 );

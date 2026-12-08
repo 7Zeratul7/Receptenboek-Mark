@@ -771,5 +771,52 @@ RECEPTEN.push(
   ],
   tips: ['Feijoada is op zijn best als hij een nacht heeft gestaan. Maak hem een dag van tevoren en warm hem langzaam op; hij gaat ook goed de vriezer in.', 'De sinaasappel is geen versiering: een hap ertussen maakt het vette, zware stoofvlees weer licht. Zo eten ze het in Brazilië ook.', 'Boerenkool lijkt het meest op de Braziliaanse couve. Snijd hem heel dun en bak hem kort, dan blijft hij knapperig.'],
   alt: ['Met gedroogde zwarte bonen, zoals in Brazilië: week 400 g een nacht in ruim water en stoof ze vanaf het begin mee met 500 ml water extra. Zout dan pas op het eind.', 'Met farofa erover: bak 150 g maniokmeel (toko) met 30 g boter en een gesnipperde ui 5 minuten goudbruin. Strooi het over je bord.', 'Zonder spareribs: neem 1 kg varkensschouder in grote stukken.']
+},
+{
+  id: 'arroz-con-pollo', toegevoegd: '2026-12-08', naam: 'Arroz con pollo (Peruaanse groene rijst met kip)',
+  ook: ['arroz con pollo', 'peruaanse arroz con pollo', 'arroz verde con pollo', 'groene rijst met kip', 'rijst met kip en koriander', 'korianderrijst met kip', 'peruaanse kip met rijst', 'latijns-amerikaanse kip met rijst', 'kip met rijst uit een pan', 'eenpansgerecht kip rijst'],
+  keuken: 'Zuid-Amerikaans', soort: 'Hoofdgerecht',
+  tijd: 30, wacht: '45 minuten garen', pers: 4, niveau: 'Makkelijk', vega: false, pit: 1,
+  intro: 'Het zondagse eenpansgerecht van Peru: kippendijen die eerst goudbruin bakken en stoven in bier, waarna de rijst in dezelfde pan gaart met een groene saus van verse koriander, doperwten, wortel en paprika. De rijst wordt felgroen, geurig en zit vol smaak van de kip. Er gaat een frisse salsa criolla van rode ui en limoen bij.',
+  gerei: [
+    { tool: 'braadpan', tekst: 'Dutch oven of brede braadpan (24 à 28 cm) met deksel', of: 'Een hapjespan van 28 cm met deksel werkt ook.' },
+    { tool: 'staafmixer', tekst: 'Staafmixer met beker of blender voor de groene saus' }
+  ],
+  ingr: [
+    { kop: 'Kip' },
+    { n: 'kippendijen', q: 1000, u: 'g', x: 'met bot en vel, ca. 8 stuks; of kippenpoten' },
+    { n: 'zout', q: 2, u: 'tl' },
+    { n: 'zwarte peper', q: 1, u: 'tl' },
+    { n: 'komijn', q: 1, u: 'tl', x: 'gemalen (komijnpoeder)' },
+    { n: 'zonnebloemolie', q: 2, u: 'el' },
+    { n: 'ui', p: 'uien', q: 1, u: 'st', x: 'gesnipperd' },
+    { n: 'knoflook', q: 4, u: 'teen', x: 'fijngehakt of geperst' },
+    { n: 'rode peper', p: 'rode pepers', q: 1, u: 'st', x: 'zonder zaadjes, fijngehakt; in Peru ají amarillo' },
+    { n: 'bier', q: 300, u: 'ml', x: '1 flesje pils' },
+    { kop: 'Groene rijst' },
+    { n: 'verse koriander', q: 60, u: 'g', x: 'met steeltjes, plus een paar blaadjes om erover te strooien' },
+    { n: 'kippenbouillon', q: 400, u: 'ml', x: 'van 1 blokje' },
+    { n: 'rijst', q: 300, u: 'g', x: 'langkorrelig, afgespoeld' },
+    { n: 'wortel', p: 'wortels', q: 2, u: 'st', x: 'in blokjes van 1 cm' },
+    { n: 'rode paprika', p: "rode paprika's", q: 1, u: 'st', x: 'in reepjes' },
+    { n: 'diepvries doperwten', q: 150, u: 'g' },
+    { n: 'mais', q: 140, u: 'g', x: 'uit blik, uitgelekt', opt: true },
+    { kop: 'Salsa criolla' },
+    { n: 'rode ui', p: 'rode uien', q: 1, u: 'st', x: 'in flinterdunne halve ringen' },
+    { n: 'limoen', p: 'limoenen', q: 2, u: 'st', x: 'sap' },
+    { n: 'zout', q: 1, u: 'snuf' }
+  ],
+  stappen: [
+    { kop: 'Kip', t: 'Dep de kip droog en bestrooi hem met de helft van het zout, de peper en de komijn. Verhit de olie in de Dutch oven op middelhoog vuur en bak de kip met het vel naar beneden 6 minuten, tot het vel goudbruin is. Draai om, bak 2 minuten en schep hem uit de pan. Giet alles op 2 el vet na weg.', min: 8 },
+    { t: 'Bak de ui 5 minuten zacht in het vet. Bak de knoflook en de rode peper 1 minuut mee.', min: 6 },
+    { t: 'Giet het bier erbij en schraap het aanbaksel los. Leg de kip met het vel naar boven terug, leg de deksel erop en laat 20 minuten zachtjes stoven.', min: 20 },
+    { kop: 'Salsa criolla', t: 'Leg de rode ui 5 minuten in koud water, dan wordt hij minder scherp. Laat uitlekken en meng met het limoensap, een snufje zout en een beetje gehakte koriander. Zet weg tot het eten.', min: 5 },
+    { kop: 'Groene rijst', t: 'Pureer de koriander, op een paar takjes na voor de salsa en erover, met de bouillon met de staafmixer tot een felgroene saus.', min: 2 },
+    { t: 'Haal de kip uit de pan. Roer de rijst, de groene saus, wortel, paprika, de rest van het zout en eventueel de mais door het bier in de pan. Breng aan de kook en leg de kip er met het vel naar boven op. Leg de deksel erop en laat 18 minuten op heel laag vuur garen, zonder te roeren.', min: 18 },
+    { t: 'Strooi de doperwten over de rijst, leg de deksel terug en laat nog 5 minuten van het vuur staan. Prik met een vork door de rijst: hij moet gaar zijn en het vocht opgenomen. Is hij nog hard, doe er dan 50 ml water bij en laat nog 5 minuten op laag vuur staan.', min: 5 },
+    { t: 'Schep de rijst los, leg de kip erop en strooi er wat koriander over. Eet met de salsa criolla en een partje limoen.' }
+  ],
+  tips: ['Til de deksel niet op terwijl de rijst gaart: dan ontsnapt de stoom en blijft de rijst bovenin hard.', 'Hoe meer koriander, hoe groener de rijst. Gebruik ook de steeltjes, daar zit de meeste smaak in. Vind je koriander naar zeep smaken, neem dan peterselie met 25 g spinazie; dan is hij ook groen, maar anders van smaak.', 'In Peru gebruiken ze ají amarillo, een gele peper die fruitig en mild-pittig is. Bij de toko is hij als pasta te koop; neem dan 2 el in plaats van de rode peper.'],
+  alt: ['Zonder bier: neem 300 ml extra kippenbouillon met 1 tl azijn.', 'Met kippendijfilet: bak hem maar 3 minuten per kant en laat hem 10 minuten stoven in plaats van 20.', 'Colombiaanse stijl: geen koriandersaus, maar 1 tl kurkuma of saffraan door de bouillon, dan wordt de rijst geel.']
 }
 );
