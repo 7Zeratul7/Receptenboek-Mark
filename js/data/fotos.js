@@ -1522,6 +1522,12 @@ window.FOTOS = {
   "licentie": "CC BY-SA 3.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Scrambed_eggs.jpg"
  },
+ "rote-grutze": {
+  "src": "img/rote-grutze.jpg",
+  "auteur": "Olaf Simons",
+  "licentie": "CC BY-SA 3.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:Rote_Gr%C3%BCtze_mit_Vanilleso%C3%9Fe.JPG"
+ },
  "roti-kip": {
   "src": "img/roti-kip.jpg",
   "auteur": "Zeel Patel",
@@ -1947,6 +1953,12 @@ window.FOTOS = {
   "auteur": "Eli Hodapp",
   "licentie": "CC BY 2.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Chopsueywithrice.jpg"
+ },
+ "toltott-kaposzta": {
+  "src": "img/toltott-kaposzta.jpg",
+  "auteur": "Christo",
+  "licentie": "CC BY-SA 4.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:T%C3%B6lt%C3%B6tt_k%C3%A1poszta,_2.jpg"
  },
  "toltott-paprika": {
   "src": "img/toltott-paprika.jpg",

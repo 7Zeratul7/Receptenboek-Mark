@@ -763,5 +763,50 @@ RECEPTEN.push(
   ],
   tips: ['Snijd de zoete aardappel niet dikker dan ½ cm, anders is de kip gaar voordat de aardappel zacht is.', 'In Korea bakken ze het laatste restje in de pan met een kom rijst, 1 tl sesamolie en verkruimeld nori tot gebakken rijst (bokkeumbap). Doe dat vooral ook: de aangekoekte saus is het lekkerst.', 'Gochujang is pittig maar ook zoet. Met 3 el is dit flink pittig; neem 2 el als je voorzichtig wilt beginnen.'],
   alt: ['Met kaas, zoals het nu in Seoul gegeten wordt: strooi op het eind 100 g geraspte mozzarella in het midden, doe de deksel erop en laat 2 minuten smelten.', 'Met rijstcakes (tteok, uit de toko): week 200 g een kwartier in water en bak ze de laatste 6 minuten mee.', 'Als wrap: leg een schep kip en wat rijst in een blad kropsla en eet het uit de hand.', 'Kipfilet kan ook, maar bak dan 3 minuten korter; hij wordt sneller droog.']
+},
+{
+  id: 'jjimdak', toegevoegd: '2026-12-08', naam: 'Jjimdak (Koreaanse gestoofde kip met glasnoedels)',
+  ook: ['jjimdak', 'andong jjimdak', 'andong-jjimdak', 'jjim dak', 'koreaanse gestoofde kip', 'koreaanse stoofkip', 'kip met glasnoedels', 'kip in sojasaus met aardappel', 'korean braised chicken', 'soy braised chicken'],
+  keuken: 'Koreaans', soort: 'Hoofdgerecht',
+  tijd: 30, wacht: '35 minuten stoven', pers: 4, niveau: 'Makkelijk', vega: false, pit: 1,
+  intro: 'De stoofkip uit de stad Andong: kippendijen met aardappel, wortel en ui in een glanzende, zoet-zoute saus van sojasaus, bruine suiker, knoflook en gember, met een klein pepertje erin. Op het eind gaan er glasnoedels in die alle saus opzuigen en glad en glibberig worden. Een grote pan om met z\'n allen uit te eten, met rijst erbij.',
+  gerei: [
+    { tool: 'braadpan', tekst: 'Dutch oven of brede braadpan (minimaal 4 liter) met deksel', of: 'Een hapjespan met deksel van 28 cm werkt ook.' },
+    { tool: 'rijstkoker', tekst: 'Rijstkoker of pan met deksel voor de rijst' }
+  ],
+  ingr: [
+    { n: 'rijst', q: 300, u: 'g' },
+    { n: 'glasnoedels', q: 100, u: 'g', x: 'liefst Koreaanse dangmyeon van zoete aardappel (toko)' },
+    { kop: 'Saus' },
+    { n: 'sojasaus', q: 6, u: 'el' },
+    { n: 'donkere sojasaus', q: 1, u: 'el', x: 'of ketjap manis; geeft de mooie donkere kleur' },
+    { n: 'bruine suiker', q: 3, u: 'el' },
+    { n: 'mirin', q: 2, u: 'el', x: 'of 1 tl suiker extra' },
+    { n: 'knoflook', q: 6, u: 'teen', x: 'geperst of geraspt' },
+    { n: 'gember', q: 15, u: 'g', x: 'geraspt' },
+    { n: 'zwarte peper', q: 0.5, u: 'tl', x: 'versgemalen' },
+    { n: 'water', q: 500, u: 'ml' },
+    { kop: 'Stoof' },
+    { n: 'kippendijen', q: 1000, u: 'g', x: 'met bot en vel, ca. 8 stuks; of 700 g kippendijfilet in grote stukken' },
+    { n: 'zonnebloemolie', q: 1, u: 'el' },
+    { n: 'vastkokende aardappelen', q: 400, u: 'g', x: 'geschild, in stukken van 4 cm' },
+    { n: 'wortel', p: 'wortels', q: 2, u: 'st', x: 'in schuine stukken van 2 cm' },
+    { n: 'ui', p: 'uien', q: 1, u: 'st', x: 'in 8 parten' },
+    { n: 'rode peper', p: 'rode pepers', q: 1, u: 'st', x: 'in schuine ringetjes; in Andong gedroogde Koreaanse pepers' },
+    { n: 'lente-ui', p: 'lente-uien', q: 3, u: 'st', x: 'in stukken van 4 cm' },
+    { n: 'sesamolie', q: 1, u: 'el' },
+    { n: 'sesamzaad', q: 1, u: 'el' }
+  ],
+  stappen: [
+    { t: 'Leg de glasnoedels in een kom met koud water en laat ze 30 minuten weken, tot ze buigzaam zijn. Kook intussen straks de rijst in de rijstkoker of volgens de verpakking.', min: 30 },
+    { kop: 'Saus', t: 'Roer in een kom de sojasaus, donkere sojasaus, bruine suiker, mirin, knoflook, gember, peper en het water door elkaar tot de suiker is opgelost.' },
+    { kop: 'Stoof', t: 'Dep de kip droog. Verhit de olie in de Dutch oven op middelhoog vuur en bak de kippendijen met het vel naar beneden 6 minuten, tot het vel goudbruin is. Draai ze om en bak 2 minuten. Schep zoveel van het vet uit de pan als je kunt.', min: 8 },
+    { t: 'Giet de saus over de kip en breng aan de kook. Doe de aardappel en wortel erbij, leg de deksel erop en laat 20 minuten zachtjes stoven. Schep halverwege een keer om.', min: 20 },
+    { t: 'Doe de ui en de rode peper erbij en laat nog 10 minuten stoven zonder deksel, tot de aardappel gaar is en de saus iets is ingekookt.', min: 10 },
+    { t: 'Giet de glasnoedels af, knip ze met een schaar een paar keer door en schep ze met de lente-ui door de saus. Laat 3 à 5 minuten zachtjes doorkoken en schep vaak om, tot de noedels doorzichtig en bruin zijn en de saus hebben opgezogen. Wordt het te droog, doe er dan 100 ml water bij.', min: 5 },
+    { t: 'Sprenkel de sesamolie erover en strooi het sesamzaad erop. Zet de pan op tafel en eet met rijst.' }
+  ],
+  tips: ['Doe de glasnoedels er pas op het allerlaatst in. Ze zuigen heel veel saus op; laat je ze te lang staan, dan wordt het droog en plakken ze aan de bodem.', 'Koreaanse glasnoedels van zoete aardappel zijn dikker en steviger dan Chinese mungbonennoedels en blijven beter heel. Bij de toko heten ze dangmyeon.', 'In Korea eten ze er een bakje kimchi of ingelegde radijs bij, voor wat fris tegen de zoete saus.'],
+  alt: ['Pittiger: doe er 1 el gochujang of 1 tl chilivlokken bij de saus, of drie rode pepers.', 'Met kippendijfilet: dan stooft hij in 15 minuten in plaats van 20, en hoef je geen vet af te scheppen.', 'Zonder glasnoedels: dan is het een stoofkip met aardappel, ook lekker; laat de saus dan iets verder inkoken.']
 }
 );

@@ -164,6 +164,11 @@ window.UIEN = {
     'stifado': { ui: ['gele ui', 'Gesnipperd valt hij in de lange stooftijd helemaal weg en maakt hij de saus zoet; de hele sjalotjes zijn de uien die je ziet', 'witte ui'], sjalot: ['sjalot', 'Kleine sjalotjes blijven heel in de stoof en worden zoet en zacht, zoals de kleine uitjes in Griekenland', 'zilveruitjes', 'rode ui'] },
     'kip-citroen-olijven': { ui: ['gele ui', 'Geraspt smelt hij in de saus en maakt hem dik en zoet, zoals in Marokko', 'rode ui'] },
     'bangers-and-mash': { ui: ['gele ui', 'Twintig minuten langzaam gebakken wordt hij zoet en bruin; dat is de smaak van de jus', 'rode ui'] },
-    'pindasoep': { ui: ['gele ui', 'Hij trekt mee in de bouillon en geeft de soep een zoete basis', 'witte ui', 'sjalot'] }
+    'pindasoep': { ui: ['gele ui', 'Hij trekt mee in de bouillon en geeft de soep een zoete basis', 'witte ui', 'sjalot'] },
+    /* Week van 2026-12-08 */
+    'toltott-kaposzta': { ui: ['gele ui', 'Rauw en fijngesnipperd in de vulling wordt hij in twee uur stoven zacht en zoet; een rode ui kleurt de vulling grauw', 'witte ui', 'sjalot'] },
+    'jjimdak': { ui: ['gele ui', 'In grote parten blijft hij heel in de saus en wordt hij zacht en zoet, net als in Korea', 'witte ui'] },
+    'arroz-con-pollo': { ui: ['gele ui', 'Zacht gebakken in het kippenvet is hij de zoete basis van de rijst; de rode ui gaat rauw in de salsa', 'witte ui'], 'rode ui': ['rode ui', 'Rauw in de salsa criolla is hij mild, knapperig en mooi paars, zoals in Peru', 'sjalot'] },
+    'ga-kho-gung': { sjalot: ['sjalot', 'In dunne ringen smelt hij in de karamelsaus en is hij zoeter en milder dan ui, zoals in Vietnam', 'gele ui'] }
   }
 };

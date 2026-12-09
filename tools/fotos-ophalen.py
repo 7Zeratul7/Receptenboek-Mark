@@ -226,6 +226,12 @@ ARTIKELEN = {
     # stifado: Wikipedia 'Stifado' heeft alleen een foto van een gedekte Griekse tafel, dus tegeltje
     'kip-citroen-olijven': 'Chicken tagine', 'bangers-and-mash': 'Bangers and mash',
     'pindasoep': 'Peanut soup', 'muhallabia': 'Muhallebi',
+    # 1.111.0
+    # ga-kho-gung: Wikipedia 'Kho (cooking technique)' toont thịt kho (varkensvlees), dus tegeltje
+    'toltott-kaposzta': 'File:Töltött káposzta, 2.jpg',
+    # arroz-con-pollo: Wikipedia 'Arroz con pollo' toont de gele versie, niet de groene Peruaanse, dus tegeltje
+    # jjimdak: foto 'Andong jjimdak' heeft licentie KOGL, die het script overslaat, dus tegeltje
+    'rote-grutze': 'File:Rote Grütze mit Vanillesoße.JPG',
 }
 
 VRIJ = re.compile(r'^(cc0|public domain|pd|cc by(-sa)? [\d.]+)', re.I)

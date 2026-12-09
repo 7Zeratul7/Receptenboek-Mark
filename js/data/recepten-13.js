@@ -745,5 +745,41 @@ RECEPTEN.push(
   ],
   tips: ['Drie dagen is het lekkerst, twee is het minimum en vijf mag ook. De azijn maakt het vlees mals en geeft de smaak; korter marineren proef je meteen.', 'Ontbijtkoek doet hier hetzelfde als in hachee: hij bindt de saus en geeft zoet en specerijen. Neem gewone ontbijtkoek, geen met stukjes.', 'Sauerbraten is op de tweede dag nog lekkerder en kan in de saus goed de vriezer in.', 'In het Rijnland eten ze er aardappelknoedels (Kartoffelklöße) en appelmoes bij. Kant-en-klare Knödel liggen bij Duitse supermarkten.'],
   alt: ['Zonder wijn: neem 300 ml azijn en 450 ml water voor de marinade.', 'In de slowcooker: braad het vlees en de groente aan zoals hierboven, en laat het daarna met het vocht 7 à 8 uur op laag garen. Bind de saus op het eind in een pan op het vuur.', 'Zonder rozijnen kan ook, maar doe er dan 1 tl stroop extra bij.']
+},
+{
+  id: 'rote-grutze', toegevoegd: '2026-12-08', naam: 'Rote Grütze met vanillesaus',
+  ook: ['rote grütze', 'rote grutze', 'rote gruetze', 'rode grutten', 'rode vruchtenpudding', 'rodevruchtenpudding', 'rood fruit toetje', 'bessenpudding', 'rote grütze mit vanillesoße', 'noord-duits toetje', 'bosvruchten toetje', 'warme vanillesaus'],
+  keuken: 'Duits & Oostenrijks', soort: 'Dessert',
+  tijd: 25, wacht: '2 uur afkoelen', pers: 4, niveau: 'Makkelijk', vega: true,
+  intro: 'Het toetje van Noord-Duitsland en Denemarken: rood fruit (bessen, frambozen, kersen) kort gekookt met suiker en een beetje maïzena, tot een glanzende, dikke compote waar het fruit nog heel in zit. Koud geschept, met een plas lauwe zelfgemaakte vanillesaus. Fris, zoet en zuur tegelijk, en met diepvriesfruit het hele jaar door te maken.',
+  gerei: [
+    { tool: 'kookpan', tekst: 'Twee steelpannen, een garde en 4 schaaltjes of glazen' }
+  ],
+  ingr: [
+    { kop: 'Rote Grütze' },
+    { n: 'bosvruchten', q: 600, u: 'g', x: 'diepvries, liefst een rode mix met bessen, frambozen en kersen' },
+    { n: 'water', q: 200, u: 'ml', x: 'of rood vruchtensap, zoals kersen- of druivensap' },
+    { n: 'suiker', q: 80, u: 'g' },
+    { n: 'vanillesuiker', q: 8, u: 'g' },
+    { n: 'maïzena', q: 30, u: 'g' },
+    { n: 'citroen', p: 'citroenen', q: 0.5, u: 'st', x: 'sap' },
+    { kop: 'Vanillesaus' },
+    { n: 'melk', q: 500, u: 'ml', x: 'volle melk' },
+    { n: 'vanillestokje', p: 'vanillestokjes', q: 1, u: 'st', x: 'of 1 tl vanille-extract' },
+    { n: 'eidooier', p: 'eidooiers', q: 2, u: 'st' },
+    { n: 'suiker', q: 40, u: 'g' },
+    { n: 'maïzena', q: 15, u: 'g' }
+  ],
+  stappen: [
+    { kop: 'Rote Grütze', t: 'Breng het fruit (nog bevroren mag) met drie kwart van het water, de suiker en de vanillesuiker in een steelpan aan de kook. Laat 3 minuten zachtjes koken, tot het fruit ontdooid is en sap heeft losgelaten. Roer voorzichtig, dan blijft het fruit zoveel mogelijk heel.', min: 5 },
+    { t: 'Roer de maïzena met de rest van het water glad in een kopje. Giet het al roerend bij het fruit en laat 1 minuut zachtjes doorkoken, tot het sap dik wordt en glanst.', min: 2 },
+    { t: 'Haal de pan van het vuur, roer het citroensap erdoor en proef: te zuur, nog een beetje suiker. Verdeel over de schaaltjes, laat afkoelen en zet ze minstens 2 uur in de koelkast.', min: 120 },
+    { kop: 'Vanillesaus', t: 'Snijd het vanillestokje in de lengte open en schraap het merg eruit. Verwarm de melk met het stokje en het merg in de tweede steelpan tot hij dampt.', min: 5 },
+    { t: 'Klop in een kom de eidooiers, de suiker en de maïzena met de garde tot een glad, lichtgeel papje.', min: 2 },
+    { t: 'Vis het stokje eruit. Giet de hete melk in een dun straaltje bij de eidooiers en klop goed door. Giet alles terug in de pan en verwarm op laag vuur, al roerend met de garde, tot de saus net begint te borrelen en dik is als yoghurtdrank, 2 à 3 minuten. Haal hem direct van het vuur.', min: 3 },
+    { t: 'Laat de saus lauw worden of koud, en schenk hem bij het opdienen over de koude rote Grütze.' }
+  ],
+  tips: ['Het fruit mag niet lang koken: na 3 minuten is het zacht maar nog heel. Kook je langer, dan wordt het jam.', 'Leg een stuk plasticfolie direct op de vanillesaus als je hem koud wilt eten, dan komt er geen vel op.', 'In Duitsland eten ze er ook vanille-ijs of halfgeslagen slagroom bij, of alleen een scheut koude melk.'],
+  alt: ['Geen tijd voor vanillesaus: neem 500 ml vanillesaus of vanillevla uit een pak.', 'Met kersen uit een pot: neem een pot kersen op sap (350 g uitgelekt) en 250 g diepvries frambozen, en gebruik het sap van de kersen in plaats van water.', 'Vegan: neem in de vanillesaus plantaardige melk en laat de eidooiers weg; neem dan 25 g maïzena.']
 }
 );
