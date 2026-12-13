@@ -130,6 +130,7 @@ window.HOOFD = {
   'curry-madras': ['rundvlees', 'tomaat', 'rijst'],
   'kip-madras': ['kip', 'tomaat', 'rijst'],
   'curry-madras-lam': ['lamsvlees', 'tomaat', 'rijst'],
+  'curry-madras-verspakket': ['kip', 'bloemkool', 'kokosmelk', 'rijst'],
   'chicken-tikka-masala': ['kip', 'tomatenroomsaus', 'rijst'],
   'kip-korma': ['kip', 'yoghurt', 'room', 'rijst'],
   'kip-biryani': ['rijst', 'kip', 'yoghurt'],

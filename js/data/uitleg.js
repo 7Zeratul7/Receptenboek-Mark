@@ -391,6 +391,10 @@ window.UITLEG = [
   { id: 'rozenwater', naam: 'Rozenwater', namen: ['rozenwater'],
     wat: 'Water met de geur van rozen (oranjebloesemwater: van sinaasappelbloesem). Een paar druppels geven desserts in het Midden-Oosten hun bloemige geur.',
     waar: 'Turkse of Marokkaanse supermarkt en de toko; PLUS heeft het (Souq) bij de wereldkeuken. Pas op: in de drogisterij is rozenwater vaak gezichtsreiniger, dat is niet om te eten.',
-    tip: 'Gebruik het met mate: te veel smaakt naar zeep. Niet te vinden? Vanille, of een beetje geraspte sinaasappelschil.' }
+    tip: 'Gebruik het met mate: te veel smaakt naar zeep. Niet te vinden? Vanille, of een beetje geraspte sinaasappelschil.' },
+  { id: 'verspakket-curry-madras', naam: 'Verspakket curry madras (AH)', namen: ['verspakket curry madras'],
+    wat: 'Een pakket van Albert Heijn met de verse groente en de saus voor een curry madras voor 4 personen: bloemkool, winterpeen, paprika, tomaten, rode ui, rode peper, een limoen, een pakje kokosmelk en een zakje kruidenpasta. Zelf koop je de kip, de rijst en de olie.',
+    waar: 'Albert Heijn, in het koelvak bij de verspakketten (maaltijdpakketten), naast de verse groente.',
+    tip: 'Het is een vers product: kijk naar de houdbaarheidsdatum en bewaar het in de koelkast. Kook je voor 2, gebruik dan de helft van alles; de rest van de groente gaat in een roerbakgerecht of soep.' }
 
 ];
