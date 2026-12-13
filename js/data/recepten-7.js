@@ -91,6 +91,56 @@ RECEPTEN.push(
   tips: ['Lamsschouder is vetter dan rundvlees. Schep na het stoven het vet dat bovenop drijft er met een lepel af.', 'Lekker met naan en een schepje yoghurt om de scherpte te temperen.']
 },
 {
+  id: 'curry-madras-verspakket', toegevoegd: '2026-12-13', variantVan: 'curry-madras', variant: 'AH verspakket',
+  naam: 'Snelle curry madras met kip en groente (AH verspakket)',
+  ook: ['verspakket', 'ah verspakket', 'verspakket curry madras', 'ah curry madras', 'curry madras pakket', 'maaltijdpakket curry', 'curry met bloemkool', 'kip madras bloemkool'],
+  tijd: 30, wacht: null, niveau: 'Makkelijk', pit: 1, methodes: null,
+  intro: 'De curry madras van het AH verspakket (4 personen): kip met bloemkool, winterpeen, paprika en tomaat in een saus van kruidenpasta en kokosmelk. Alles zit in het pakket behalve de kip, de rijst en de olie. In 30 minuten op tafel. Heb je knoflook, gember, tomatenpuree of garam masala in huis? Onder ‘Meer smaak’ staat wat het lekkerder maakt.',
+  gerei: [
+    { tool: 'hapjespan', tekst: 'Ruime hapjespan of Dutch oven (26 à 28 cm) met deksel', of: 'Een wok met deksel kan ook.' },
+    { tool: 'rijstkoker', tekst: 'Rijstkoker of pan met deksel voor de rijst' }
+  ],
+  ingr: [
+    { kop: 'Uit het verspakket' },
+    { n: 'verspakket curry madras', p: 'verspakketten curry madras', q: 1, u: 'st', x: 'van AH, voor 4 personen: bloemkool, winterpeen, paprika, tomaten, rode ui, rode peper, limoen, kokosmelk en kruidenpasta' },
+    { kop: 'Zelf toevoegen' },
+    { n: 'kippendijfilet', q: 300, u: 'g', x: 'in blokjes van 2 à 3 cm' },
+    { n: 'zonnebloemolie', q: 2, u: 'el' },
+    { n: 'basmatirijst', q: 300, u: 'g', x: 'of volkoren basmatirijst' },
+    { n: 'zout' },
+    { kop: 'Meer smaak (als je het in huis hebt)' },
+    { n: 'knoflook', q: 2, u: 'teen', x: 'fijngehakt of geperst', opt: true },
+    { n: 'gember', q: 15, u: 'g', x: 'geraspt', opt: true },
+    { n: 'tomatenpuree', q: 1, u: 'el', opt: true },
+    { n: 'kerriepoeder', q: 1, u: 'tl', x: 'voor meer kracht en pit; jouw Hot curry is al pittig', opt: true },
+    { n: 'garam masala', q: 1, u: 'tl', x: 'aan het eind', opt: true },
+    { n: 'verse koriander', q: 15, u: 'g', x: 'fijngehakt, tip van het pakket', opt: true },
+    { n: 'Griekse yoghurt', q: 100, u: 'g', x: 'een schepje erop, tegen de scherpte', opt: true }
+  ],
+  stappen: [
+    { t: 'Was de groente. Snijd de bloemkool in kleine roosjes en de winterpeen in blokjes van 1 cm (kleiner gaart sneller; de peen is het hardst). Snijd de paprika en de tomaten in grove stukken. Pel de ui en snipper hem fijn.', min: 10 },
+    { t: 'Halveer de rode peper, haal de zaadjes eruit als je het minder pittig wilt, en hak hem fijn. Pers de limoen uit. Snijd de knoflook en rasp de gember, als je die gebruikt.', min: 3 },
+    { t: 'Kook de rijst in de rijstkoker of volgens de verpakking.', min: 12 },
+    { t: 'Dep de kip droog en bestrooi hem met een snuf zout. Verhit de olie in de hapjespan op hoog vuur en bak de kip in 4 à 5 minuten rondom bruin. Hij hoeft nog niet gaar: dat doet hij straks in de saus.', min: 5 },
+    { t: 'Zet het vuur op middelhoog. Bak de ui 2 minuten mee. Doe de knoflook en de gember (als je die gebruikt) er de laatste halve minuut bij; ze verbranden snel.', min: 2 },
+    { t: 'Zet het vuur hoog. Doe de groente en zoveel rode peper als je wilt erbij en roerbak alles 4 minuten.', min: 4 },
+    { t: 'Zet het vuur op middelhoog. Roer de kruidenpasta erdoor, met de tomatenpuree en de kerriepoeder als je die gebruikt, en bak 2 minuten tot het geurt. Zo smaakt de pasta voller.', min: 2 },
+    { t: 'Giet de kokosmelk erbij en breng aan de kook. Doe de deksel erop en laat 10 minuten zachtjes stoven op laag vuur, tot de bloemkool en de peen gaar zijn. Is de kokosmelk dik of klonterig uit het pakje? Dat is normaal: hij wordt vanzelf vloeibaar in de warme pan.', min: 10 },
+    { t: 'Roer het limoensap erdoor, beetje bij beetje, en de garam masala als je die gebruikt. Proef en breng op smaak met zout. Bestrooi met koriander en serveer met de rijst en een schepje yoghurt.' }
+  ],
+  tips: [
+    'Meer smaak: knoflook en gember horen in een echte madras en ontbreken in het pakket. Met tomatenpuree wordt de saus dieper en roder, met garam masala aan het eind warmer en geuriger.',
+    'Wil je een stevigere maaltijd? Het pakket rekent 300 g kip voor 4 personen, dat is 75 g per persoon. Met 400 à 500 g kip eet je beter; de saus is ruim genoeg.',
+    'Kippendijfilet blijft sappiger tijdens het stoven dan kipfilet. Kipfilet kan ook, maar bak hem dan maar 3 minuten aan.',
+    'Te pittig? Niet de hele rode peper erin, of roer er een schepje yoghurt doorheen op je bord.',
+    'Lekker met naanbrood, zoals op het pakket staat.'
+  ],
+  alt: [
+    'Vega (tip van het pakket): vervang de kip door 2 aubergines in blokjes. Bak ze eerst goudbruin in de olie, of 12 minuten in de airfryer op 200 °C met 1 el olie.',
+    'Liever de echte madras van scratch? Kies hierboven de variant *Kip*: met verse specerijen, tomaat en meer kip.'
+  ]
+},
+{
   id: 'chicken-tikka-masala', naam: 'Chicken tikka masala', keuken: 'Indiaas', soort: 'Hoofdgerecht',
   tijd: 45, wacht: '1 uur marineren', pers: 4, niveau: 'Gemiddeld', vega: false, pit: 1,
   intro: 'Geroosterde stukjes gemarineerde kip in een romige, licht rokerige tomatensaus.',
