@@ -1291,5 +1291,102 @@ RECEPTEN.push(
   ],
   tips: ['Breekt een blad als je het van de kool trekt, kook de kool dan nog een minuut. Laten de binnenste bladeren niet los, haal de kool dan uit het water en snijd een nieuwe laag van de stronk weg.', 'Roer niet in de pan, anders gaan de rolletjes open. De naad naar beneden en dicht tegen elkaar houdt ze dicht.', 'Net als elke stoof is töltött káposzta een dag later lekkerder. In Hongarije maken ze een hele pan voor de feestdagen en warmen ze hem dagen op. Hij kan ook goed de vriezer in.'],
   alt: ['Met savooiekool: de bladeren zijn soepeler en hoeven maar 2 minuten te koken, maar zijn kleiner. Neem er dan 16.', 'In de slowcooker: leg alles in laagjes zoals hierboven, met 400 ml water, en laat 6 uur op laag garen.', 'Zonder rookworst: leg er 4 plakjes ontbijtspek in reepjes onder, of laat hem weg en doe er 1 tl karwijzaad bij.']
+},
+{
+  id: 'tanjia', toegevoegd: '2026-12-15', naam: 'Tanjia (Marokkaans stoofvlees met knoflook en ingelegde citroen)',
+  ook: ['tanjia', 'tangia', 'tanjia marrakchia', 'tangia marrakchia', 'marokkaans stoofvlees', 'stoofvlees uit marrakech', 'rundvlees met ingelegde citroen', 'runderschenkel stoven', 'marokkaanse stoofpot', 'vlees met knoflook en komijn', 'pulled beef marokkaans'],
+  keuken: 'Marokkaans', soort: 'Hoofdgerecht',
+  tijd: 260, pers: 4, niveau: 'Makkelijk', vega: false,
+  intro: 'Het vrijgezellengerecht van Marrakech: vlees met een hele handvol knoflook, ingelegde citroen, komijn en saffraan gaat in een kruik naar de oven van het badhuis en staat daar de hele dag in de hete as. Thuis doe je het in de Dutch oven op het laagste vuur. Er komt bijna geen water bij: het vlees gaart in zijn eigen sap en boter, tot het uit elkaar valt en de knoflook zo zacht is dat je hem op je brood smeert. Met een frisse tomatensalade en brood om alles op te deppen. Het lange weekendgerecht van deze week.',
+  gerei: [
+    { tool: 'braadpan', tekst: 'Dutch oven (24 à 26 cm) met een goed sluitende deksel', of: 'Een slowcooker werkt ook: 8 uur op laag, met maar 100 ml water.' }
+  ],
+  ingr: [
+    { kop: 'Vlees' },
+    { n: 'runderschenkel', q: 1200, u: 'g', x: 'schenkelplakken met bot (3 à 4 plakken van 3 cm); of 1 kg runderstoofvlees in grote stukken' },
+    { n: 'knoflook', q: 12, u: 'teen', x: 'gepeld, heel (een hele bol)' },
+    { n: 'ingelegde citroen', p: 'ingelegde citroenen', q: 1, u: 'st', x: 'uit een pot, in vieren; zie Alternatieven als je hem niet hebt' },
+    { n: 'saffraan', q: 1, u: 'snuf', x: 'draadjes, verkruimeld in 2 el warm water; mag ook weg' },
+    { n: 'komijn', q: 2, u: 'tl', x: 'gemalen (komijnpoeder)' },
+    { n: 'gemberpoeder', q: 1, u: 'tl' },
+    { n: 'ras el hanout', q: 1, u: 'tl', opt: true },
+    { n: 'zout', q: 1, u: 'tl' },
+    { n: 'zwarte peper', q: 1, u: 'tl', x: 'versgemalen' },
+    { n: 'olijfolie', q: 3, u: 'el' },
+    { n: 'roomboter', q: 40, u: 'g', x: 'in plaats van smen (Marokkaanse gezouten boter)' },
+    { n: 'water', q: 200, u: 'ml' },
+    { kop: 'Salade' },
+    { n: 'tomaat', p: 'tomaten', q: 4, u: 'st', x: 'in kleine blokjes' },
+    { n: 'komkommer', p: 'komkommers', q: 1, u: 'st', x: 'in kleine blokjes' },
+    { n: 'rode ui', p: 'rode uien', q: 1, u: 'st', x: 'heel fijn gesnipperd' },
+    { n: 'verse peterselie', q: 20, u: 'g', x: 'fijngehakt' },
+    { n: 'citroen', p: 'citroenen', q: 1, u: 'st', x: 'sap' },
+    { n: 'olijfolie', q: 2, u: 'el' },
+    { n: 'komijn', q: 1, u: 'snuf' },
+    { kop: 'Erbij' },
+    { n: 'Turks brood', q: 1, u: 'st', x: 'of pitabroodjes of zelfgemaakt platbrood' }
+  ],
+  stappen: [
+    { kop: 'Vlees', t: 'Doe het vlees in de koude Dutch oven met de hele knoflooktenen, de ingelegde citroen, de saffraan met zijn weekwater, de komijn, het gemberpoeder, de ras el hanout, het zout en de peper. Giet de olie erover, leg de boter in klontjes ertussen en schep alles met je handen om tot het vlees overal bedekt is. Heb je tijd, laat het dan afgedekt een paar uur of een nacht in de koelkast staan; nodig is het niet.' },
+    { t: 'Giet het water erbij. Het vlees hoort niet onder water te staan: tanjia gaart in zijn eigen sap. Leg de deksel erop en breng op middelhoog vuur aan de kook, 5 minuten.', min: 5 },
+    { t: 'Zet het vuur op de laagste stand en laat het vlees met de deksel erop 3½ uur heel zachtjes stoven. Til de deksel alleen elk uur even op: schud de pan of schep voorzichtig om, en doe er 50 ml water bij als de bodem droog wordt. Bakt er iets aan, zet dan een vlamverdeler onder de pan of schuif hem half van de pit.', min: 210 },
+    { t: 'Het is klaar als het vlees van het bot valt en de knoflook als boter is. Haal de deksel eraf en laat de saus 10 minuten zachtjes inkoken tot hij dik en glanzend is. Haal de botten eruit (het merg is lekker op brood) en trek het vlees in grove stukken. Proef: ingelegde citroen is zout, dus zout pas nu bij als het nodig is.', min: 10 },
+    { kop: 'Salade', t: 'Meng terwijl het vlees inkookt de tomaat, komkommer, rode ui en peterselie in een kom. Maak aan met het citroensap, de olie, de snuf komijn en wat zout en peper.' },
+    { kop: 'Erbij', t: 'Verwarm het brood een paar minuten in de airfryer of de koekenpan. Schep het vlees met de saus op een schaal en leg de zachte knoflook erbij. Eet het met je handen: scheur een stuk brood af, pak er vlees mee en smeer er een teentje knoflook op. De salade eet je ertussendoor.' }
+  ],
+  tips: ['Schenkel is het beste vlees hiervoor: het bindweefsel smelt tot gelei en maakt de saus vanzelf dik. Met gewone runderlappen wordt het droger; neem dan 50 ml extra water.', 'Het laagste vuur is echt laag: je moet het nauwelijks horen pruttelen. Kookt het harder, dan wordt het vlees draderig in plaats van zacht.', 'Lekker de volgende dag: de smaken trekken nog meer in elkaar. Warm het zachtjes op met 3 el water.'],
+  alt: ['Met lamsvlees, zoals ook veel in Marrakech: 1,2 kg lamsschouder met bot, of lamsschenkels. Stooft in 3 uur gaar.', 'Zonder ingelegde citroen: rasp de schil van 1 citroen erbij en pers er op het eind de helft van het sap boven uit, met een halve theelepel extra zout.', 'Liever met couscous of rijst dan brood: kook 300 g couscous of rijst en schep het vlees en de saus erover.'],
+  bij: ['zaalouk', 'yoghurt-platbrood']
+},
+{
+  id: 'hunkar-begendi', toegevoegd: '2026-12-15', naam: 'Hünkar beğendi (lamsstoof op romige auberginepuree)',
+  ook: ['hunkar begendi', 'hünkar beğendi', 'hunkar', 'sultans genot', 'sultan\'s delight', 'lamsstoof met aubergine', 'lamsstoof op auberginepuree', 'auberginepuree', 'begendi', 'beğendi', 'turkse lamsstoof', 'turks stoofvlees'],
+  keuken: 'Turks', soort: 'Hoofdgerecht',
+  tijd: 120, pers: 4, niveau: 'Gemiddeld', vega: false,
+  intro: 'Een klassieker uit de paleiskeuken van Istanbul: zacht gestoofd lamsvlees in tomatensaus, geschept op een romige puree van geroosterde aubergine, boter, melk en kaas. De naam betekent "de sultan vond het lekker". De stoof pruttelt anderhalf uur vanzelf; in die tijd rooster je de aubergines in de airfryer en roer je de puree. Een weekendgerecht met een beetje werk, maar niets moeilijks.',
+  gerei: [
+    { tool: 'braadpan', tekst: 'Dutch oven (24 cm) met deksel voor de stoof', of: 'Een hapjespan met deksel werkt ook; houd het vuur dan heel laag.' },
+    { tool: 'airfryer', tekst: 'Airfryer om de aubergines te roosteren', of: 'Heb je gas, dan kun je ze ook direct op de vlam blakeren (zie Tips).' },
+    { tool: 'kookpan', tekst: 'Steelpan en een garde voor de puree' }
+  ],
+  ingr: [
+    { kop: 'Stoof' },
+    { n: 'lamsschouder', q: 800, u: 'g', x: 'zonder bot, in blokjes van 3 cm; of lamsstoofvlees' },
+    { n: 'olijfolie', q: 2, u: 'el' },
+    { n: 'ui', p: 'uien', q: 1, u: 'st', x: 'gesnipperd' },
+    { n: 'groene paprika', p: 'groene paprika\'s', q: 1, u: 'st', x: 'in blokjes; of 2 groene puntpaprika\'s' },
+    { n: 'knoflook', q: 3, u: 'teen', x: 'fijngehakt' },
+    { n: 'tomatenpuree', q: 2, u: 'el' },
+    { n: 'paprikapoeder', q: 1, u: 'tl', x: 'gewoon, niet gerookt' },
+    { n: 'tomatenblokjes', q: 400, u: 'g' },
+    { n: 'gedroogde tijm', q: 1, u: 'tl' },
+    { n: 'water', q: 300, u: 'ml', x: 'heet' },
+    { n: 'zout', q: 1, u: 'tl' },
+    { n: 'zwarte peper', x: 'versgemalen' },
+    { kop: 'Auberginepuree' },
+    { n: 'aubergine', p: 'aubergines', q: 3, u: 'st', x: 'samen ongeveer 900 g' },
+    { n: 'citroen', p: 'citroenen', q: 0.5, u: 'st', x: 'sap' },
+    { n: 'roomboter', q: 40, u: 'g' },
+    { n: 'bloem', q: 40, u: 'g' },
+    { n: 'melk', q: 400, u: 'ml', x: 'volle' },
+    { n: 'geraspte kaas', q: 60, u: 'g', x: 'belegen, of Turkse kaşar als je die vindt' },
+    { n: 'nootmuskaat', q: 1, u: 'snuf' },
+    { n: 'zout', q: 0.5, u: 'tl' },
+    { kop: 'Erbij' },
+    { n: 'verse peterselie', q: 10, u: 'g', x: 'fijngehakt' },
+    { n: 'Turks brood', q: 1, u: 'st', opt: true }
+  ],
+  stappen: [
+    { kop: 'Stoof', t: 'Dep het vlees droog met keukenpapier. Verhit de olie in de Dutch oven op hoog vuur en bak het vlees in twee porties rondom bruin, 4 minuten per portie. Te veel tegelijk in de pan en het gaat koken in plaats van bakken. Schep het vlees uit de pan.', min: 8 },
+    { t: 'Zet het vuur op middelhoog. Bak de ui en de paprika 5 minuten in het vet dat in de pan zit, tot ze zacht zijn. Doe de knoflook, de tomatenpuree en het paprikapoeder erbij en bak 1 minuut mee, al roerend.', min: 6 },
+    { t: 'Doe het vlees met zijn sap terug in de pan, met de tomatenblokjes, de tijm, het hete water, het zout en wat peper. Schraap de aanbaksels los van de bodem. Breng aan de kook, zet het vuur laag, leg de deksel er schuin op en laat 1½ uur zachtjes stoven, tot het vlees zacht is. Roer af en toe.', min: 90 },
+    { kop: 'Auberginepuree', t: 'Prik de aubergines intussen met een vork een paar keer in. Leg ze in de airfryer en rooster ze 35 minuten op 200 °C; keer ze halverwege. Ze zijn klaar als de schil gerimpeld en bruin is en ze helemaal in elkaar zakken als je erop drukt.', min: 35 },
+    { t: 'Laat ze 5 minuten afkoelen. Snijd ze open, schep het zachte vruchtvlees eruit en laat het 5 minuten uitlekken in een zeef: het bittere vocht moet eruit. Hak het daarna fijn met een mes en schep het citroensap erdoor, zodat het niet grauw wordt.', min: 10 },
+    { t: 'Smelt de boter in de steelpan op middelhoog vuur. Roer de bloem erdoor en laat 1 minuut garen. Giet de melk er in drie keer bij en klop steeds met de garde tot het glad is. Laat 4 minuten zachtjes koken, al kloppend, tot je een dikke witte saus hebt.', min: 5 },
+    { t: 'Roer de aubergine en de kaas erdoor en laat nog 2 à 3 minuten op laag vuur warm worden, tot de puree romig en glad is. Breng op smaak met de nootmuskaat, het zout en wat peper.', min: 3 },
+    { kop: 'Erbij', t: 'Proef de stoof: is de saus nog dun, kook hem dan de laatste 10 minuten zonder deksel in. Schep een bed auberginepuree op elk bord, maak in het midden een kuil en schep het vlees met de saus erin. Strooi de peterselie erover en eet eventueel met Turks brood.' }
+  ],
+  tips: ['Op gas is de puree nog lekkerder: leg de aubergines direct op de vlam van de grootste pit en draai ze om de paar minuten met een tang, 12 à 15 minuten, tot de schil helemaal zwart is. Dat geeft de rooksmaak die je in Turkije proeft. Leg aluminiumfolie rond de pit tegen het knoeien.', 'Lamsschouder is het beste stoofvlees: het vet houdt het sappig. Lamsbout wordt in deze tijd droger.', 'De stoof en de puree kun je een dag van tevoren maken. Warm de puree op met 2 el melk.'],
+  alt: ['Met rundvlees: 800 g runderlappen in blokjes. Laat dan 2 uur stoven en doe 100 ml extra water erbij.', 'Met kippendijfilet: 700 g in stukken; 30 minuten stoven is genoeg.', 'Liever geen kaas: laat hem weg en doe 1 extra el boter door de puree.']
 }
 );

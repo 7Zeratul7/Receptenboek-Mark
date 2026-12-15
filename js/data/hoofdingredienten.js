@@ -380,5 +380,10 @@ window.HOOFD = {
   jjimdak: ['kip', 'aardappel', 'glasnoedels', 'wortel'],
   'ga-kho-gung': ['kip', 'gember', 'rijst', 'paksoi'],
   'arroz-con-pollo': ['kip', 'rijst', 'koriander', 'doperwten'],
-  'rote-grutze': ['rood fruit', 'vanillesaus']
+  'rote-grutze': ['rood fruit', 'vanillesaus'],
+  tanjia: ['rundvlees', 'knoflook', 'ingelegde citroen', 'tomatensalade'],
+  'hunkar-begendi': ['lamsvlees', 'aubergine', 'tomaat', 'kaas'],
+  gyudon: ['rundvlees', 'ui', 'rijst', 'broccoli'],
+  vogelnestjes: ['gehakt', 'ei', 'tomatensaus', 'aardappelpuree'],
+  'mango-sticky-rice': ['kleefrijst', 'kokosmelk', 'mango']
 };

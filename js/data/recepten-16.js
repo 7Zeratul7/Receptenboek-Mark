@@ -1282,5 +1282,42 @@ RECEPTEN.push(
   ],
   tips: ['Durf de karamel echt donker te laten worden: dat geeft de diepe, licht bittere smaak. Wordt hij zwart en ruikt hij verbrand, begin dan opnieuw; dat smaak je in het hele gerecht.', 'Kippendij blijft sappig in de saus; kipfilet wordt sneller droog. Neem je toch filet, laat dan 5 minuten korter sudderen.', 'Zoveel gember lijkt veel, maar in de karamel wordt hij zacht en zoet. Snijd hem dun, dan eet je hem gewoon mee.'],
   alt: ['Met kipfilet in plaats van kippendijfilet: 5 minuten korter sudderen.', 'Met kant-en-klare karamel: geen goed idee, die is te zoet en niet bitter genoeg. 3 el bruine suiker zonder hem eerst te karamelliseren werkt wel, maar de saus wordt lichter van smaak.', 'Met broccoli of sperziebonen in plaats van paksoi: stoom ze 6 à 7 minuten.']
+},
+{
+  id: 'mango-sticky-rice', toegevoegd: '2026-12-15', naam: 'Mango sticky rice (Thaise kleefrijst met kokos en mango)',
+  ook: ['mango sticky rice', 'khao niao mamuang', 'khao niew mamuang', 'kleefrijst met mango', 'thaise kleefrijst', 'sticky rice', 'kokosrijst met mango', 'mango met kokosrijst', 'thais dessert', 'thais toetje', 'rijstdessert'],
+  keuken: 'Thais', soort: 'Dessert',
+  tijd: 50, wacht: '4 uur weken', pers: 4, niveau: 'Makkelijk', vega: true,
+  intro: 'Het bekendste toetje van Thailand: kleverige rijst die in zoete, licht zoute kokosmelk trekt, met plakken rijpe mango en een romig kokossausje erover. De rijst stoom je in het stoommandje van de rijstkoker. Je moet hem wel een paar uur van tevoren laten weken, verder is het heel eenvoudig.',
+  gerei: [
+    { tool: 'rijstkoker', tekst: 'Rijstkoker met stoommandje, en een schone theedoek of een vel bakpapier', of: 'Een vergiet boven een pan kokend water, met een deksel erop.' },
+    { tool: 'kookpan', tekst: 'Steelpan' }
+  ],
+  ingr: [
+    { kop: 'Rijst' },
+    { n: 'kleefrijst', q: 250, u: 'g', x: 'Thaise kleefrijst (glutinous rice); geen sushirijst' },
+    { kop: 'Kokosmelk' },
+    { n: 'kokosmelk', q: 300, u: 'ml', x: 'volvet, goed geschud' },
+    { n: 'suiker', q: 60, u: 'g' },
+    { n: 'zout', q: 0.5, u: 'tl' },
+    { kop: 'Kokossaus' },
+    { n: 'kokosmelk', q: 100, u: 'ml' },
+    { n: 'suiker', q: 1, u: 'tl' },
+    { n: 'zout', q: 1, u: 'snuf' },
+    { n: 'maizena', q: 1, u: 'tl' },
+    { kop: 'Erbij' },
+    { n: 'mango', p: 'mango\'s', q: 2, u: 'st', x: 'rijp en zacht' },
+    { n: 'sesamzaad', q: 1, u: 'el', x: 'geroosterd', opt: true }
+  ],
+  stappen: [
+    { kop: 'Rijst', t: 'Spoel de kleefrijst 3 à 4 keer in een kom koud water, tot het water bijna helder is. Laat hem minstens 4 uur, of een nacht, weken in ruim koud water.', min: 240 },
+    { t: 'Giet de rijst af. Bekleed het stoommandje met een natte, uitgewrongen theedoek of met bakpapier waar je met een vork gaatjes in prikt, schep de rijst erin en strijk hem plat. Doe water in de rijstkoker zoals voor stomen, zet het mandje erop en stoom de rijst 25 minuten. Draai hem halverwege om met een spatel. Hij is klaar als alle korrels glazig en zacht zijn.', min: 25, stoom: true },
+    { kop: 'Kokosmelk', t: 'Verwarm intussen de kokosmelk met de suiker en het zout in de steelpan op laag vuur, tot de suiker is opgelost. Laat het niet koken.', min: 3 },
+    { t: 'Schep de hete rijst in een kom, giet de warme kokosmelk erover en roer voorzichtig om. Leg er een bord op en laat 20 minuten staan: de rijst zuigt de kokosmelk op en wordt glanzend.', min: 20 },
+    { kop: 'Kokossaus', t: 'Roer de maizena los in 1 el van de kokosmelk. Verwarm de rest met de suiker en het zout, roer de maizena erdoor en laat 1 à 2 minuten zachtjes koken, tot het sausje net wat dikker is.', min: 2 },
+    { kop: 'Erbij', t: 'Schil de mango\'s, snijd de twee platte wangen langs de pit af en snijd ze in plakken. Schep de rijst op bordjes, leg de mango ernaast, schep de kokossaus erover en strooi er eventueel sesamzaad over. Eet de rijst lauw of op kamertemperatuur.' }
+  ],
+  tips: ['Gewone rijst of sushirijst werkt niet: alleen kleefrijst (ook wel glutinous of sweet rice) wordt zo kleverig en zacht. Hij bevat geen gluten; de naam slaat op het plakken.', 'Kies mango\'s die zacht aanvoelen en zoet ruiken. De kleine gele (Thaise of ataulfo) zijn het lekkerst; een harde mango laat je een paar dagen naast een banaan rijpen.', 'Kleefrijst wordt hard in de koelkast. Restjes warm je op in de magnetron met 1 el water.'],
+  alt: ['Zonder stoommandje: kook de geweekte rijst in de rijstkoker met maar 200 ml water. Hij wordt iets papperiger, maar wel lekker.', 'Met verse ananas of rijpe perzik als er geen goede mango is.', 'In Thailand strooien ze er geroosterde gele mungboontjes over in plaats van sesamzaad, voor de crunch.']
 }
 );

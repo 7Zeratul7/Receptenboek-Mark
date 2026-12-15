@@ -24,6 +24,7 @@ window.PRIJSKOPPELING = {
   'peer': { zoek: ['peren', 'handperen', 'conference peren'], niet: ['fruitijs', 'ijsjes', 'ijs', 'waterijs', 'stroop', 'stoof'], st: 170, ruim: 0 },
   'stoofpeer': { zoek: ['stoofperen'], niet: ['vla', 'cake', 'siroop', 'kaneel', 'aarts', 'stoofpeertjes', 'uitstovers', 'traditionele'], st: 150 },
   'citroen': { niet: ['dreft', 'afwas', 'afwasmiddel', 'thee', 'sap', 'toiletblok', 'schuurmiddel', 'schuurpoeder', 'allesreiniger', 'vaatwasser', 'kwark', 'koeken', 'cakemix', 'taart', 'mineraalwater', 'clear', 'kogels', 'pangafilet', 'shot'] },
+  'mango': { zoek: ['mango', "mango's", 'eetrijpe mango', 'rijpe mango', 'mango kent', 'mango eetrijp'], niet: ['sap', 'nectar', 'drink', 'ijs', 'maaza', 'passievrucht', 'liter', 'o2life', 'sisi', 'waterijs', 'pirulo', 'powerade', 'gedroogd', 'chutney', 'yoghurt', 'stukjes', 'blokjes'], st: 400, ruim: 1 },
   'citroengras': { niet: ['thee', 'infusie', 'detox', 'zonnatura', 'verstegen'], st: 25 },
   'tomaat': { zoek: ['tomaten', 'trostomaten', 'roma tomaten'], niet: ['gepelde', 'gepeld', 'cherry', 'snack', 'gedroogd', 'blokjes', 'gezeefd', 'puree', 'bouillon', 'soep'], st: 100, ruim: 0 },
   'ui': { zoek: ['uien', 'gele uien'], niet: ['rode', 'gebakken', 'zilver', 'bosui', 'soep', 'ringen', 'amsterdamse', 'zuur'], st: 100 },
@@ -380,6 +381,8 @@ window.PRIJSKOPPELING = {
   'maggi': { zoek: ['maggi aroma', 'maggi arome', 'aroma maggi'] },
   'shaoxing rijstwijn': { als: 'mirin' },
   'mirin': {},
+  'sake': { geen: true },
+  'kleefrijst': { zoek: ['kleefrijst', 'glutinous rice'], niet: ['zwart', 'zwarte', 'mirin', 'wine'] },
   'tahoe': { zoek: ['tofu', 'tahoe'], niet: ['gerookt', 'gerookte', 'gemarineerd', 'zijden', 'zijdetofu', 'blokjes', 'gebakken', 'pittig'] },
   'tempeh': { niet: ['gemarineerd', 'gerookt', 'blokjes'] },
 

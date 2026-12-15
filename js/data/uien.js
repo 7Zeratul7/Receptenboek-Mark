@@ -169,6 +169,11 @@ window.UIEN = {
     'toltott-kaposzta': { ui: ['gele ui', 'Rauw en fijngesnipperd in de vulling wordt hij in twee uur stoven zacht en zoet; een rode ui kleurt de vulling grauw', 'witte ui', 'sjalot'] },
     'jjimdak': { ui: ['gele ui', 'In grote parten blijft hij heel in de saus en wordt hij zacht en zoet, net als in Korea', 'witte ui'] },
     'arroz-con-pollo': { ui: ['gele ui', 'Zacht gebakken in het kippenvet is hij de zoete basis van de rijst; de rode ui gaat rauw in de salsa', 'witte ui'], 'rode ui': ['rode ui', 'Rauw in de salsa criolla is hij mild, knapperig en mooi paars, zoals in Peru', 'sjalot'] },
-    'ga-kho-gung': { sjalot: ['sjalot', 'In dunne ringen smelt hij in de karamelsaus en is hij zoeter en milder dan ui, zoals in Vietnam', 'gele ui'] }
+    'ga-kho-gung': { sjalot: ['sjalot', 'In dunne ringen smelt hij in de karamelsaus en is hij zoeter en milder dan ui, zoals in Vietnam', 'gele ui'] },
+    /* Week van 2026-12-15 */
+    'hunkar-begendi': { ui: ['gele ui', 'Hij bakt zacht met de paprika en valt in anderhalf uur stoven weg in de saus, die er zoet en dik van wordt', 'witte ui', 'sjalot'] },
+    'gyudon': { ui: ['gele ui', 'In halve ringen wordt hij in de zoete saus zacht en zoet maar blijft hij heel, zoals in Japan; hij is de helft van het gerecht', 'witte ui'] },
+    'vogelnestjes': { ui: ['gele ui', 'Gesnipperd en zacht gebakken in het braadvet geeft hij de tomatensaus een zoete basis', 'witte ui', 'sjalot'] },
+    'tanjia': { 'rode ui': ['rode ui', 'Rauw in de salade is hij mild, knapperig en geeft hij kleur', 'sjalot', 'lente-ui'] }
   }
 };
