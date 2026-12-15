@@ -781,5 +781,57 @@ RECEPTEN.push(
   ],
   tips: ['Het fruit mag niet lang koken: na 3 minuten is het zacht maar nog heel. Kook je langer, dan wordt het jam.', 'Leg een stuk plasticfolie direct op de vanillesaus als je hem koud wilt eten, dan komt er geen vel op.', 'In Duitsland eten ze er ook vanille-ijs of halfgeslagen slagroom bij, of alleen een scheut koude melk.'],
   alt: ['Geen tijd voor vanillesaus: neem 500 ml vanillesaus of vanillevla uit een pak.', 'Met kersen uit een pot: neem een pot kersen op sap (350 g uitgelekt) en 250 g diepvries frambozen, en gebruik het sap van de kersen in plaats van water.', 'Vegan: neem in de vanillesaus plantaardige melk en laat de eidooiers weg; neem dan 25 g maïzena.']
+},
+{
+  id: 'vogelnestjes', toegevoegd: '2026-12-15', naam: 'Vogelnestjes in tomatensaus (gehakt met een ei erin)',
+  ook: ['vogelnestjes', 'vogelnestje', 'vogelnest', 'nids d\'oiseaux', 'nid d\'oiseau', 'gehaktbal met ei', 'gehakt met ei', 'gehaktballen met ei', 'ei in gehakt', 'gehaktballen in tomatensaus met puree', 'belgische gehaktballen'],
+  keuken: 'Belgisch', soort: 'Hoofdgerecht',
+  tijd: 75, pers: 4, niveau: 'Makkelijk', vega: false,
+  intro: 'Een Vlaamse klassieker van oma: een hardgekookt ei in een jasje van gekruid gehakt, rondom bruin gebakken en daarna gestoofd in tomatensaus. Halveer je ze op je bord, dan zie je het ei als een nestje in het gehakt. Met aardappelpuree en gestoomde sperziebonen is het echte doordeweekse thuiskost, en kinderen vinden het prachtig.',
+  gerei: [
+    { tool: 'braadpan', tekst: 'Dutch oven (24 à 28 cm) met deksel', of: 'Een hapjespan met deksel werkt ook.' },
+    { tool: 'kookpan', tekst: 'Kookpan voor de eieren en de aardappelen, en een stamper' },
+    { tool: 'rijstkoker', tekst: 'Rijstkoker met stoommandje voor de sperziebonen (en eventueel de eieren)', of: 'Een vergiet boven een pan kokend water, of gewoon koken.' }
+  ],
+  ingr: [
+    { kop: 'Vogelnestjes' },
+    { n: 'ei', p: 'eieren', q: 4, u: 'st', x: 'om hard te koken' },
+    { n: 'half-om-half gehakt', q: 600, u: 'g' },
+    { n: 'ei', p: 'eieren', q: 1, u: 'st', x: 'voor in het gehakt' },
+    { n: 'paneermeel', q: 40, u: 'g' },
+    { n: 'melk', q: 2, u: 'el' },
+    { n: 'nootmuskaat', q: 1, u: 'snuf' },
+    { n: 'zout', q: 1, u: 'tl' },
+    { n: 'zwarte peper', x: 'versgemalen' },
+    { n: 'bloem', q: 2, u: 'el', x: 'om door te rollen' },
+    { n: 'roomboter', q: 30, u: 'g' },
+    { kop: 'Tomatensaus' },
+    { n: 'ui', p: 'uien', q: 1, u: 'st', x: 'gesnipperd' },
+    { n: 'knoflook', q: 2, u: 'teen', x: 'fijngehakt' },
+    { n: 'tomatenpuree', q: 2, u: 'el' },
+    { n: 'tomatenblokjes', q: 800, u: 'g', of: { q: 780, u: 'g', n: 'pastasaus uit een pot' } },
+    { n: 'laurierblad', p: 'laurierbladeren', q: 1, u: 'st' },
+    { n: 'gedroogde tijm', q: 1, u: 'tl' },
+    { n: 'suiker', q: 1, u: 'tl' },
+    { kop: 'Erbij' },
+    { n: 'kruimige aardappelen', q: 1000, u: 'g', x: 'geschild, in stukken' },
+    { n: 'melk', q: 150, u: 'ml', x: 'warm' },
+    { n: 'roomboter', q: 30, u: 'g' },
+    { n: 'sperziebonen', q: 400, u: 'g', x: 'puntjes eraf' },
+    { n: 'verse peterselie', q: 10, u: 'g', x: 'fijngehakt', opt: true }
+  ],
+  stappen: [
+    { kop: 'Vogelnestjes', t: 'Kook {#ei} eieren hard: leg ze in kokend water en kook ze 9 minuten. Laat ze schrikken in koud water en pel ze.', min: 9, stoom: 'de eieren 13 minuten (hard)' },
+    { t: 'Meng het gehakt kort met het ei, het paneermeel, de melk, de nootmuskaat, het zout en wat peper; niet te lang kneden, anders wordt het taai. Verdeel het in {#ei} gelijke porties.' },
+    { t: 'Maak je handen nat. Druk een portie gehakt plat in je hand, leg er een gepeld ei op en vouw het gehakt eromheen tot een gesloten ovaal zonder scheurtjes. Rol de nestjes door de bloem.' },
+    { t: 'Smelt de boter in de Dutch oven op middelhoog vuur en bak de nestjes rondom bruin, 8 minuten; draai ze voorzichtig met twee lepels. Schep ze uit de pan.', min: 8 },
+    { kop: 'Tomatensaus', t: 'Bak de ui 4 minuten in het braadvet tot hij zacht is. Doe de knoflook en de tomatenpuree erbij en bak 1 minuut mee. Giet de tomatenblokjes erbij, met de laurier, de tijm, de suiker en wat zout en peper, en breng aan de kook.', min: 5 },
+    { t: 'Leg de nestjes in de saus, leg de deksel erop en laat 25 minuten zachtjes stoven op laag vuur. Keer ze halverwege en schep er wat saus over.', min: 25 },
+    { kop: 'Erbij', t: 'Kook intussen de aardappelen in 20 minuten gaar in water met zout. Giet af, laat even uitdampen en stamp ze fijn met de warme melk en de boter. Breng op smaak met zout, peper en wat nootmuskaat.', min: 20, stoom: 'de aardappelen 25 minuten' },
+    { t: 'Stoom de sperziebonen 8 minuten in het stoommandje van je rijstkoker, of in een vergiet boven een pan kokend water met de deksel erop. Stomen is hier de eerste keuze: ze blijven knapperig en fris groen. Liever koken? Kook ze 6 à 7 minuten in water met zout.', min: 8, stoom: true },
+    { t: 'Haal het laurierblad uit de saus. Snijd de nestjes in de lengte doormidden, zodat je het ei ziet, en leg ze met de saus naast de puree en de bonen. Strooi er eventueel peterselie over.' }
+  ],
+  tips: ['Het gehakt houdt beter om het ei als het ei droog is: dep het na het pellen af met keukenpapier.', 'Zorg dat het gehakt overal even dik is en geen scheurtjes heeft, anders barst het open in de saus.', 'Vogelnestjes zijn ook lekker koud, doormidden op een broodje met mosterd.'],
+  alt: ['Met friet uit de airfryer in plaats van puree, zoals in de Belgische frituur.', 'Met kalfsgehakt of rundergehakt: de nestjes worden iets steviger.', 'Uit de airfryer in plaats van de pan: 15 minuten op 180 °C, daarna 15 minuten in de warme saus laten trekken.']
 }
 );

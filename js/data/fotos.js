@@ -594,6 +594,12 @@ window.FOTOS = {
   "licentie": "CC BY-SA 3.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Pita_giros.JPG"
  },
+ "gyudon": {
+  "src": "img/gyudon.jpg",
+  "auteur": "Ocdp",
+  "licentie": "CC0",
+  "bron": "https://commons.wikimedia.org/wiki/File:Gyuu-don_001.jpg"
+ },
  "hachee": {
   "src": "img/hachee.jpg",
   "auteur": "Flanamsterdam",
@@ -641,6 +647,12 @@ window.FOTOS = {
   "auteur": "Beyrouthhh at English Wikipedia",
   "licentie": "CC BY 3.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg"
+ },
+ "hunkar-begendi": {
+  "src": "img/hunkar-begendi.jpg",
+  "auteur": "E4024",
+  "licentie": "CC BY-SA 4.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:H%C3%BCnkarbe%C4%9Fendi.jpg"
  },
  "hutspot-rookworst": {
   "src": "img/hutspot-rookworst.jpg",
@@ -1210,6 +1222,12 @@ window.FOTOS = {
   "auteur": "Juhan Harm.",
   "licentie": "CC BY 2.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Ujuvad_saarekesed.jpg"
+ },
+ "mango-sticky-rice": {
+  "src": "img/mango-sticky-rice.jpg",
+  "auteur": "Dennis Wong",
+  "licentie": "CC BY 2.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_(3859549574).jpg"
  },
  "massaman-curry": {
   "src": "img/massaman-curry.jpg",

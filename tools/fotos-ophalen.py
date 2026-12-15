@@ -232,6 +232,11 @@ ARTIKELEN = {
     # arroz-con-pollo: Wikipedia 'Arroz con pollo' toont de gele versie, niet de groene Peruaanse, dus tegeltje
     # jjimdak: foto 'Andong jjimdak' heeft licentie KOGL, die het script overslaat, dus tegeltje
     'rote-grutze': 'File:Rote Grütze mit Vanillesoße.JPG',
+    # 1.113.0
+    # tanjia: Wikipedia 'Tanjia' toont alleen de kruiken in de as, niet het gerecht, dus tegeltje
+    # vogelnestjes: nl:Vogelnestje toont een gepaneerd Scotch egg zonder tomatensaus, dus tegeltje
+    'hunkar-begendi': 'Hünkâr beğendi', 'gyudon': 'Gyūdon',
+    'mango-sticky-rice': 'Mango sticky rice',
 }
 
 VRIJ = re.compile(r'^(cc0|public domain|pd|cc by(-sa)? [\d.]+)', re.I)

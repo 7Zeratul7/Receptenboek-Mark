@@ -808,5 +808,45 @@ RECEPTEN.push(
   ],
   tips: ['Doe de glasnoedels er pas op het allerlaatst in. Ze zuigen heel veel saus op; laat je ze te lang staan, dan wordt het droog en plakken ze aan de bodem.', 'Koreaanse glasnoedels van zoete aardappel zijn dikker en steviger dan Chinese mungbonennoedels en blijven beter heel. Bij de toko heten ze dangmyeon.', 'In Korea eten ze er een bakje kimchi of ingelegde radijs bij, voor wat fris tegen de zoete saus.'],
   alt: ['Pittiger: doe er 1 el gochujang of 1 tl chilivlokken bij de saus, of drie rode pepers.', 'Met kippendijfilet: dan stooft hij in 15 minuten in plaats van 20, en hoef je geen vet af te scheppen.', 'Zonder glasnoedels: dan is het een stoofkip met aardappel, ook lekker; laat de saus dan iets verder inkoken.']
+},
+{
+  id: 'gyudon', toegevoegd: '2026-12-15', naam: 'Gyudon (Japanse rijstkom met rundvlees en ui)',
+  ook: ['gyudon', 'gyuudon', 'gyu don', 'beef bowl', 'japanse beef bowl', 'rundvlees op rijst', 'japanse rijstkom', 'donburi', 'rijstkom met vlees', 'sukiyaki op rijst'],
+  keuken: 'Japans', soort: 'Hoofdgerecht',
+  tijd: 35, pers: 4, niveau: 'Makkelijk', vega: false,
+  intro: 'Het snelle middageten van Japan: flinterdun rundvlees en zachte uien, een paar minuten gegaard in een zoet-zoute saus van dashi, sojasaus en mirin, en met de saus over een kom witte rijst geschept. Met lente-ui, rode gember en wie wil een eidooier erop. Gestoomde broccoli met sesam maakt er een hele maaltijd van.',
+  gerei: [
+    { tool: 'hapjespan', tekst: 'Hapjespan of koekenpan (28 cm)', of: 'Een wok werkt ook.' },
+    { tool: 'rijstkoker', tekst: 'Rijstkoker met stoommandje, voor de rijst en de broccoli', of: 'Een pan met deksel voor de rijst en een vergiet boven kokend water voor de broccoli.' }
+  ],
+  ingr: [
+    { n: 'sushirijst', q: 300, u: 'g', x: 'of andere Japanse rijst' },
+    { kop: 'Vlees' },
+    { n: 'entrecote', q: 500, u: 'g', x: 'of ribeye; half bevroren in flinterdunne plakjes, of laat de slager het snijden' },
+    { n: 'ui', p: 'uien', q: 2, u: 'st', x: 'in halve ringen van een halve centimeter' },
+    { n: 'dashi', q: 250, u: 'ml', x: 'van instant dashipoeder: 1 tl op 250 ml heet water' },
+    { n: 'sojasaus', q: 4, u: 'el', x: 'Japanse (Kikkoman)' },
+    { n: 'mirin', q: 4, u: 'el' },
+    { n: 'sake', q: 2, u: 'el', opt: true },
+    { n: 'suiker', q: 1, u: 'el' },
+    { n: 'gember', q: 10, u: 'g', x: 'geraspt' },
+    { kop: 'Erbij' },
+    { n: 'broccoli', q: 500, u: 'g', x: 'in roosjes' },
+    { n: 'sesamzaad', q: 1, u: 'el', x: 'geroosterd' },
+    { n: 'lente-ui', p: 'lente-uien', q: 2, u: 'st', x: 'in dunne ringetjes' },
+    { n: 'benishoga', q: 20, u: 'g', x: 'of roze sushigember, fijngesneden', opt: true },
+    { n: 'eidooier', p: 'eidooiers', q: 4, u: 'st', x: 'heel vers', opt: true }
+  ],
+  stappen: [
+    { t: 'Spoel de rijst in een zeef onder de kraan tot het water helder is, en kook hem in de rijstkoker of volgens de verpakking.', min: 25 },
+    { kop: 'Vlees', t: 'Leg het vlees 30 minuten in de vriezer als je het zelf snijdt: half bevroren snijd je het veel dunner. Snijd het tegen de draad in in plakjes van 2 mm, en halveer grote plakjes.' },
+    { kop: 'Erbij', t: 'Leg de broccoli de laatste 6 minuten in het stoommandje boven de rijst, of in een vergiet boven een pan kokend water met de deksel erop. Stomen is hier de eerste keuze: de broccoli blijft knapperig en groen en wordt niet waterig. Liever koken? Kook hem 4 minuten in water met zout. Strooi het sesamzaad erover.', min: 6, stoom: true },
+    { kop: 'Vlees', t: 'Breng in de hapjespan de dashi, sojasaus, mirin, sake, suiker en gember aan de kook. Doe de uien erin en laat ze 5 minuten op middelhoog vuur zachtjes koken, tot ze zacht en doorschijnend zijn.', min: 5 },
+    { t: 'Leg het vlees erbij en trek de plakjes met eetstokjes of een vork uit elkaar. Laat 2 minuten zachtjes garen, tot er net geen roze meer te zien is, en schep het grijze schuim eraf. Niet langer: dun vlees wordt snel taai.', min: 2 },
+    { t: 'Schep de rijst in kommen en schep het vlees en de uien erop, met een paar lepels saus: die moet in de rijst trekken. Leg eventueel een eidooier in het midden en strooi de lente-ui en de rode gember erover. Eet met de broccoli ernaast.' }
+  ],
+  tips: ['Het vlees moet echt flinterdun zijn, anders wordt het taai in de korte kooktijd. Bij de toko en sommige slagers ligt kant-en-klaar shabu-shabu- of sukiyakivlees; dat is precies goed.', 'Een rauwe eidooier is in Japan heel gewoon: hij mengt met de hete saus tot een romige laag. Liever niet rauw? Leg er een zachtgekookt ei op (6½ minuut).', 'Wat dashi en mirin zijn, zie je als je op de naam tikt. Zonder dashi kun je water met een halve tl kippenbouillonpoeder nemen; het smaakt dan minder Japans maar wel lekker.'],
+  alt: ['Met varkensvlees (butadon): flinterdunne varkenslapjes of -schouder, 3 minuten garen.', 'Zonder sake: laat hem weg of neem 1 el droge witte wijn.', 'Met spinazie in plaats van broccoli: 300 g in 1 minuut laten slinken in de saus nadat het vlees eruit is.'],
+  bij: ['gestoomde-groenten-sesam']
 }
 );
