@@ -12,6 +12,12 @@ window.FOTOS = {
   "licentie": "CC BY-SA 3.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Ayam_Rica-rica.JPG"
  },
+ "aji-de-gallina": {
+  "src": "img/aji-de-gallina.jpg",
+  "auteur": "Feralbt",
+  "licentie": "CC BY-SA 3.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:Aj%C3%AD_de_gallina.jpg"
+ },
  "aloo-gobi": {
   "src": "img/aloo-gobi.jpg",
   "auteur": "Sapanabehl",
@@ -581,6 +587,12 @@ window.FOTOS = {
   "auteur": "Kobako",
   "licentie": "CC BY-SA 2.5",
   "bron": "https://commons.wikimedia.org/wiki/File:Gulasch.jpg"
+ },
+ "gundel-palacsinta": {
+  "src": "img/gundel-palacsinta.jpg",
+  "auteur": "dpotera",
+  "licentie": "CC BY 2.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:Gundel_Palacsinta_at_Gundel.jpg"
  },
  "gyoza": {
   "src": "img/gyoza.jpg",
@@ -1228,6 +1240,12 @@ window.FOTOS = {
   "auteur": "Dennis Wong",
   "licentie": "CC BY 2.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_(3859549574).jpg"
+ },
+ "maqluba": {
+  "src": "img/maqluba.jpg",
+  "auteur": "Arafataslan",
+  "licentie": "Public domain",
+  "bron": "https://commons.wikimedia.org/wiki/File:Makluba.JPG"
  },
  "massaman-curry": {
   "src": "img/massaman-curry.jpg",

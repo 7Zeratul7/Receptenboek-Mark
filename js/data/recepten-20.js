@@ -818,5 +818,54 @@ RECEPTEN.push(
   ],
   tips: ['Til de deksel niet op terwijl de rijst gaart: dan ontsnapt de stoom en blijft de rijst bovenin hard.', 'Hoe meer koriander, hoe groener de rijst. Gebruik ook de steeltjes, daar zit de meeste smaak in. Vind je koriander naar zeep smaken, neem dan peterselie met 25 g spinazie; dan is hij ook groen, maar anders van smaak.', 'In Peru gebruiken ze ají amarillo, een gele peper die fruitig en mild-pittig is. Bij de toko is hij als pasta te koop; neem dan 2 el in plaats van de rode peper.'],
   alt: ['Zonder bier: neem 300 ml extra kippenbouillon met 1 tl azijn.', 'Met kippendijfilet: bak hem maar 3 minuten per kant en laat hem 10 minuten stoven in plaats van 20.', 'Colombiaanse stijl: geen koriandersaus, maar 1 tl kurkuma of saffraan door de bouillon, dan wordt de rijst geel.']
+},
+{
+  id: 'aji-de-gallina', toegevoegd: '2026-12-22', naam: 'Ají de gallina (Peruaanse kip in romige gele pepersaus)',
+  ook: ['aji de gallina', 'ají de gallina', 'aji de pollo', 'peruaanse kip', 'peruaanse romige kip', 'kip in gele pepersaus', 'kip in pepersaus', 'kip met aji amarillo', 'getrokken kip in romige saus', 'pulled kip peruaans', 'kip met walnoten en kaas', 'peruvian creamy chicken'],
+  keuken: 'Zuid-Amerikaans', soort: 'Hoofdgerecht',
+  tijd: 60, pers: 4, niveau: 'Gemiddeld', vega: false, pit: 1,
+  intro: 'Comfortfood uit Lima: gepocheerde kip, in draadjes getrokken en opgewarmd in een romige, felgele saus van ají amarillo (een fruitige, mild pittige Peruaanse peper), ui, knoflook, brood geweekt in melk, walnoten en Parmezaanse kaas. Het brood maakt de saus dik en fluweelzacht. Je eet het met witte rijst, gekookte aardappel, een half ei en een zwarte olijf, precies zoals in Peru.',
+  gerei: [
+    { tool: 'kookpan', tekst: 'Kookpan voor de kip, de aardappels en de eieren' },
+    { tool: 'hapjespan', tekst: 'Hapjespan (28 cm) voor de saus' },
+    { tool: 'staafmixer', tekst: 'Staafmixer met beker of blender' },
+    { tool: 'rijstkoker', tekst: 'Rijstkoker of pan met deksel voor de rijst' }
+  ],
+  ingr: [
+    { kop: 'Kip' },
+    { n: 'kipfilet', q: 600, u: 'g', x: 'heel; of kippendijfilet' },
+    { n: 'kippenbouillon', q: 750, u: 'ml', x: 'van 1 blokje' },
+    { kop: 'Saus' },
+    { n: 'wit brood', q: 4, u: 'plak', x: 'zonder korst, in stukjes' },
+    { n: 'koffiemelk', q: 170, u: 'ml', x: '1 klein blikje of pakje ongezoete koffiemelk (evaporated milk)', of: { q: 170, u: 'ml', n: 'volle melk' } },
+    { n: 'ají amarillo pasta', q: 3, u: 'el', x: 'uit een potje, bij de toko of online; zie Tips als je hem niet hebt' },
+    { n: 'zonnebloemolie', q: 3, u: 'el' },
+    { n: 'ui', p: 'uien', q: 1, u: 'st', x: 'fijngesnipperd' },
+    { n: 'knoflook', q: 3, u: 'teen', x: 'fijngehakt of geperst' },
+    { n: 'komijn', q: 0.5, u: 'tl', x: 'gemalen (komijnpoeder)' },
+    { n: 'kurkuma', q: 0.5, u: 'tl', x: 'gemalen, voor de kleur' },
+    { n: 'walnoten', q: 50, u: 'g', x: 'gepeld, of pecannoten' },
+    { n: 'Parmezaanse kaas', q: 40, u: 'g', x: 'fijngeraspt' },
+    { n: 'zout' },
+    { n: 'zwarte peper' },
+    { kop: 'Erbij' },
+    { n: 'rijst', q: 300, u: 'g', x: 'witte langkorrelrijst' },
+    { n: 'vastkokende aardappelen', q: 500, u: 'g', x: 'in de schil; in Peru gele aardappelen' },
+    { n: 'ei', p: 'eieren', q: 2, u: 'st' },
+    { n: 'zwarte olijven', q: 8, u: 'st', x: 'liefst Kalamata', opt: true },
+    { n: 'verse peterselie', q: 10, u: 'g', x: 'fijngehakt', opt: true }
+  ],
+  stappen: [
+    { kop: 'Kip', t: 'Breng de bouillon in de kookpan aan de kook en leg de kipfilet erin. Zet het vuur laag, zodat het nauwelijks borrelt, leg de deksel erop en pocheer de kip 15 minuten, tot hij gaar is. Haal hem eruit en bewaar de bouillon.', min: 15 },
+    { t: 'Trek de kip met twee vorken in dunne draadjes zodra hij koel genoeg is.' },
+    { kop: 'Erbij', t: 'Kook intussen de rijst in de rijstkoker of volgens de verpakking. Kook de aardappels in de schil 20 minuten in water met zout. Kook de eieren de laatste 9 minuten mee bij de aardappels, of apart, en schrik ze af in koud water.', min: 20 },
+    { kop: 'Saus', t: 'Week het brood 5 minuten in de koffiemelk. Pureer het met de staafmixer met de ají amarillo, de walnoten en 150 ml van de bouillon tot een gladde, dikke saus.', min: 5 },
+    { t: 'Verhit de olie in de hapjespan op middelhoog vuur en bak de ui 8 minuten heel zacht en goudgeel, niet bruin. Doe de knoflook, de komijn en de kurkuma erbij en bak 1 minuut mee.', min: 9 },
+    { t: 'Giet de broodsaus in de pan en laat hem al roerend 5 minuten zachtjes koken. Hij wordt dik als pap; doe er steeds een scheut bouillon bij, tot hij romig is als dikke vla. Je hebt ongeveer 250 ml bouillon nodig.', min: 5 },
+    { t: 'Roer de kip en de Parmezaanse kaas erdoor en laat 3 minuten op laag vuur warm worden. Proef en breng op smaak met zout en peper. Is de saus te dik, doe er dan nog wat bouillon bij.', min: 3 },
+    { kop: 'Erbij', t: 'Pel de eieren en halveer ze. Halveer de aardappels. Schep op elk bord rijst en een paar halve aardappels, schep de ají de gallina erover of ernaast en leg er een half ei en een paar olijven op. Strooi eventueel wat peterselie erover.' }
+  ],
+  tips: ['Geen ají amarillo pasta? Bak 1 gele paprika in reepjes mee met de ui en pureer hem met het brood, met 1 rode peper zonder zaadjes of ½ tl sambal oelek. De kleur en de pit komen dichtbij; de fruitige smaak van de echte peper mis je een beetje.', 'De ui moet echt zacht en zoet worden, niet bruin: anders wordt de saus bitter en niet mooi geel.', 'Restje? Warm het de volgende dag op met een scheut water of bouillon; de saus wordt in de koelkast dik.'],
+  alt: ['Met kippendijfilet: wat sappiger. Pocheer hem 20 minuten.', 'Snel: neem een kant-en-klare gegrilde kip uit de supermarkt en pluk die in draadjes; gebruik dan bouillon van een blokje voor de saus.', 'Met crackers in plaats van brood, zoals veel Peruanen doen: 6 tuc- of soda-crackers, geweekt in de koffiemelk.']
 }
 );

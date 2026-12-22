@@ -237,6 +237,11 @@ ARTIKELEN = {
     # vogelnestjes: nl:Vogelnestje toont een gepaneerd Scotch egg zonder tomatensaus, dus tegeltje
     'hunkar-begendi': 'Hünkâr beğendi', 'gyudon': 'Gyūdon',
     'mango-sticky-rice': 'Mango sticky rice',
+    # 1.114.0
+    # ga-xao-sa-ot: geen Wikipedia-artikel over dit gerecht, dus tegeltje
+    # rabo-de-toro: Wikipedia 'Rabo de toro' toont coda alla vaccinara (Romeinse ossenstaart met selderij), dus tegeltje
+    'maqluba': 'Maqluba',
+    'aji-de-gallina': 'Ají de gallina', 'gundel-palacsinta': 'Gundel pancake',
 }
 
 VRIJ = re.compile(r'^(cc0|public domain|pd|cc by(-sa)? [\d.]+)', re.I)

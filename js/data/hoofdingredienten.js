@@ -385,5 +385,10 @@ window.HOOFD = {
   'hunkar-begendi': ['lamsvlees', 'aubergine', 'tomaat', 'kaas'],
   gyudon: ['rundvlees', 'ui', 'rijst', 'broccoli'],
   vogelnestjes: ['gehakt', 'ei', 'tomatensaus', 'aardappelpuree'],
-  'mango-sticky-rice': ['kleefrijst', 'kokosmelk', 'mango']
+  'mango-sticky-rice': ['kleefrijst', 'kokosmelk', 'mango'],
+  'rabo-de-toro': ['ossenstaart', 'rode wijn', 'groente', 'friet'],
+  maqluba: ['kip', 'rijst', 'aubergine', 'bloemkool'],
+  'gundel-palacsinta': ['flensjes', 'walnoten', 'chocoladesaus'],
+  'ga-xao-sa-ot': ['kip', 'citroengras', 'rijst', 'sperziebonen'],
+  'aji-de-gallina': ['kip', 'romige pepersaus', 'rijst', 'aardappel']
 };
