@@ -174,6 +174,11 @@ window.UIEN = {
     'hunkar-begendi': { ui: ['gele ui', 'Hij bakt zacht met de paprika en valt in anderhalf uur stoven weg in de saus, die er zoet en dik van wordt', 'witte ui', 'sjalot'] },
     'gyudon': { ui: ['gele ui', 'In halve ringen wordt hij in de zoete saus zacht en zoet maar blijft hij heel, zoals in Japan; hij is de helft van het gerecht', 'witte ui'] },
     'vogelnestjes': { ui: ['gele ui', 'Gesnipperd en zacht gebakken in het braadvet geeft hij de tomatensaus een zoete basis', 'witte ui', 'sjalot'] },
-    'tanjia': { 'rode ui': ['rode ui', 'Rauw in de salade is hij mild, knapperig en geeft hij kleur', 'sjalot', 'lente-ui'] }
+    'tanjia': { 'rode ui': ['rode ui', 'Rauw in de salade is hij mild, knapperig en geeft hij kleur', 'sjalot', 'lente-ui'] },
+    /* Week van 2026-12-22 */
+    'rabo-de-toro': { ui: ['gele ui', 'Gesnipperd en goudbruin gebakken smelt hij in drie uur stoven helemaal weg in de wijnsaus en maakt hem zoet en dik', 'sjalot', 'rode ui'] },
+    'maqluba': { ui: ['gele ui', 'Kort meegebakken met de kip geeft hij de rijst en de bouillon een zoete, hartige basis', 'witte ui', 'sjalot'] },
+    'ga-xao-sa-ot': { ui: ['gele ui', 'In partjes blijft hij in de hete wok nog licht knapperig en zoet, naast de scherpe sjalot en het citroengras', 'witte ui', 'rode ui'] },
+    'aji-de-gallina': { ui: ['gele ui', 'Fijngesnipperd en heel zacht gebakken wordt hij zoet en verdwijnt hij in de romige gele saus; hij hoort niet te kleuren', 'witte ui', 'rode ui'] }
   }
 };

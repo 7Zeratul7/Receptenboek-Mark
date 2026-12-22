@@ -75,6 +75,10 @@ window.PRIJSKOPPELING = {
   'limoen': { niet: ['sap', 'blad'] },
   'bakbanaan': {},
   'ingelegde citroen': { geen: true },
+  'aji amarillo pasta': { geen: true },   // alleen bij de toko of online
+  'ossenstaart': { zoek: ['ossenstaart', 'runderstaart'], niet: ['soep', 'bouillon'] },
+  'koffiemelk': { zoek: ['koffiemelk'], niet: ['cups', 'creamer', 'poeder', 'suikervrij'] },
+  'baharat': { niet: ['kip', 'gehakt'] },
   'rozenwater': { niet: ['micellair', 'reinigingswater', 'garnier', 'toner', 'gezicht', 'make-up'] },
   'blauwe bessen': { niet: ['jam', 'yoghurt', 'muffin'] },
   'bosvruchten': { niet: ['sorbet', 'sorbetijs', 'ijsjes', 'ijs', 'coolbest', 'fruitontbijt', 'drink', 'roosvicee', 'multivit', 'yoghurt', 'karnemelk', 'kwark', 'jam', 'thee', 'siroop'] },

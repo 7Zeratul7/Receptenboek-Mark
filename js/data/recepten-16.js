@@ -1319,5 +1319,48 @@ RECEPTEN.push(
   ],
   tips: ['Gewone rijst of sushirijst werkt niet: alleen kleefrijst (ook wel glutinous of sweet rice) wordt zo kleverig en zacht. Hij bevat geen gluten; de naam slaat op het plakken.', 'Kies mango\'s die zacht aanvoelen en zoet ruiken. De kleine gele (Thaise of ataulfo) zijn het lekkerst; een harde mango laat je een paar dagen naast een banaan rijpen.', 'Kleefrijst wordt hard in de koelkast. Restjes warm je op in de magnetron met 1 el water.'],
   alt: ['Zonder stoommandje: kook de geweekte rijst in de rijstkoker met maar 200 ml water. Hij wordt iets papperiger, maar wel lekker.', 'Met verse ananas of rijpe perzik als er geen goede mango is.', 'In Thailand strooien ze er geroosterde gele mungboontjes over in plaats van sesamzaad, voor de crunch.']
+},
+{
+  id: 'ga-xao-sa-ot', toegevoegd: '2026-12-22', naam: 'Gà xào sả ớt (Vietnamese kip met citroengras en pepers)',
+  ook: ['ga xao sa ot', 'gà xào sả ớt', 'ga xao xa ot', 'ga xao sa', 'citroengraskip', 'kip met citroengras', 'kip citroengras', 'lemongrass chicken', 'vietnamese lemongrass chicken', 'kip met sereh', 'pittige kip met citroengras', 'vietnamese roerbakkip', 'kip uit de wok vietnamees'],
+  keuken: 'Vietnamees', soort: 'Hoofdgerecht',
+  tijd: 30, wacht: '30 minuten marineren', pers: 4, niveau: 'Makkelijk', vega: false, pit: 2,
+  intro: 'Een van de populairste gerechten van de Vietnamese thuiskeuken: stukjes kippendij met heel veel fijngehakt citroengras, knoflook, rode peper en een vleugje kurkuma, snel en heet gebakken tot ze karamelliseren in vissaus en suiker. Geurig, pittig en zoet-zout. Met witte rijst, knapperige komkommer en gestoomde sperziebonen staat het in een half uur op tafel.',
+  gerei: [
+    { tool: 'wok', tekst: 'Wok', of: 'Een grote koekenpan of hapjespan van 28 cm werkt ook; bak de kip dan in twee keer, zodat hij bruin wordt en niet gaat koken.' },
+    { tool: 'rijstkoker', tekst: 'Rijstkoker of pan met deksel voor de rijst, met stoommandje voor de sperziebonen' }
+  ],
+  ingr: [
+    { n: 'jasmijnrijst', q: 300, u: 'g' },
+    { kop: 'Kip' },
+    { n: 'kippendijfilet', q: 600, u: 'g', x: 'in hapklare stukjes van 2 cm' },
+    { n: 'citroengras', q: 3, u: 'stengel', x: 'alleen het zachte binnenste, heel fijn gehakt' },
+    { n: 'knoflook', q: 4, u: 'teen', x: 'fijngehakt' },
+    { n: 'sjalot', p: 'sjalotten', q: 2, u: 'st', x: 'fijngesnipperd' },
+    { n: 'rode peper', p: 'rode pepers', q: 2, u: 'st', x: 'in ringetjes; met zaadjes als je het pittig wilt' },
+    { n: 'vissaus', q: 2, u: 'el' },
+    { n: 'suiker', q: 1, u: 'el' },
+    { n: 'kurkuma', q: 0.5, u: 'tl', x: 'gemalen (koenjit)' },
+    { n: 'zwarte peper', q: 0.5, u: 'tl', x: 'versgemalen' },
+    { n: 'zonnebloemolie', q: 2, u: 'el' },
+    { n: 'ui', p: 'uien', q: 1, u: 'st', x: 'in partjes' },
+    { n: 'water', q: 3, u: 'el' },
+    { n: 'lente-ui', p: 'lente-uien', q: 2, u: 'st', x: 'in stukjes van 3 cm' },
+    { n: 'verse koriander', q: 10, u: 'g', x: 'grof gehakt', opt: true },
+    { kop: 'Groente' },
+    { n: 'sperziebonen', q: 400, u: 'g', x: 'afgehaald' },
+    { n: 'oestersaus', q: 1, u: 'el' },
+    { n: 'komkommer', p: 'komkommers', q: 1, u: 'st', x: 'in plakjes' }
+  ],
+  stappen: [
+    { kop: 'Kip', t: 'Meng de kip in een kom met de helft van het citroengras, de helft van de knoflook, de vissaus, de suiker, de kurkuma en de zwarte peper. Laat minstens 30 minuten marineren, of een paar uur in de koelkast. Kook intussen de rijst in de rijstkoker of volgens de verpakking.', min: 30 },
+    { t: 'Verhit de olie in de wok op middelhoog vuur. Bak de rest van het citroengras en de knoflook, de sjalot en de helft van de rode peper 1 minuut, tot het heerlijk geurt maar nog niet bruin is.', min: 1 },
+    { t: 'Zet het vuur hoog. Doe de kip erbij en verdeel hem in één laag. Laat hem 2 minuten liggen zonder te roeren, zodat hij bruin kleurt, en roerbak daarna nog 3 minuten.', min: 5 },
+    { t: 'Doe de ui en het water erbij en roerbak 3 minuten, tot de kip gaar is en het vocht stroperig om de stukjes zit. Schep de lente-ui en de rest van de rode peper erdoor en bak nog 30 seconden. Proef: te zout, dan een snuf suiker; te flauw, dan ½ tl vissaus.', min: 3 },
+    { kop: 'Groente', t: 'Stoom intussen de sperziebonen 7 minuten in het stoommandje van je rijstkoker, of kook ze 6 minuten in water met zout. Schep ze om met de oestersaus.', min: 7, stoom: true },
+    { t: 'Strooi eventueel de koriander over de kip. Eet met de rijst, de sperziebonen en de plakjes komkommer om af te koelen.' }
+  ],
+  tips: ['Snijd van het citroengras de harde buitenste bladeren en het droge topje af; alleen de onderste 10 cm, de lichte zachte kern, is fijn genoeg om op te eten. Hak hem zo fijn als je kunt, anders zit je op houtige draadjes te kauwen. Een hakmolentje helpt.', 'Geen vers citroengras? Een potje citroengraspasta (2 el) of diepvries gehakt citroengras werkt prima.', 'Kippendij is hier de beste keuze: die blijft sappig op het hoge vuur.'],
+  alt: ['Met kipfilet: roerbak 1 minuut korter, anders wordt hij droog.', 'Met dunne reepjes varkenshaas of rundvlees (biefstuk): dezelfde marinade, 3 minuten roerbakken.', 'Met paksoi of broccoli in plaats van sperziebonen: stoom paksoi 4 minuten, broccoli 6 minuten.']
 }
 );
