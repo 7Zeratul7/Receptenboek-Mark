@@ -415,6 +415,14 @@ window.UITLEG = [
   { id: 'verspakket-curry-madras', naam: 'Verspakket curry madras (AH)', namen: ['verspakket curry madras'],
     wat: 'Een pakket van Albert Heijn met de verse groente en de saus voor een curry madras voor 4 personen: bloemkool, winterpeen, paprika, tomaten, rode ui, rode peper, een limoen, een pakje kokosmelk en een zakje kruidenpasta. Zelf koop je de kip, de rijst en de olie.',
     waar: 'Albert Heijn, in het koelvak bij de verspakketten (maaltijdpakketten), naast de verse groente.',
-    tip: 'Het is een vers product: kijk naar de houdbaarheidsdatum en bewaar het in de koelkast. Kook je voor 2, gebruik dan de helft van alles; de rest van de groente gaat in een roerbakgerecht of soep.' }
+    tip: 'Het is een vers product: kijk naar de houdbaarheidsdatum en bewaar het in de koelkast. Kook je voor 2, gebruik dan de helft van alles; de rest van de groente gaat in een roerbakgerecht of soep.' },
+  { id: 'luncheon-meat', naam: 'Luncheon meat', namen: ['luncheon meat'],
+    wat: 'Gekookt, gekruid varkensvlees (met wat ham) in blik, als een blok dat je in plakken snijdt. SPAM is het bekendste merk. In Korea en op Hawaï is het heel geliefd, gebakken in plakjes.',
+    waar: 'In de supermarkt bij de blikken vlees, soep of de wereldkeuken: SPAM, Tulip of het huismerk, vaak 200 of 340 g.',
+    tip: 'Niet te vinden? Plakjes gerookte ham, of een extra paar knakworstjes.' },
+  { id: 'zoutvlees', naam: 'Zoutvlees', namen: ['zoutvlees'],
+    wat: 'Gepekeld rundvlees, zoals ze het in Suriname gebruiken: stevig, heel zout vlees dat je eerst kort kookt om het zout eruit te halen. Het geeft rijst en soep een diepe, hartige smaak.',
+    waar: 'Bij de toko of de Surinaamse slager, in de koeling; soms ook bij de Turkse supermarkt. Bij de gewone supermarkt ligt het niet.',
+    tip: 'Niet te vinden? Rookworst in plakjes, of 200 g rookvlees in reepjes (dat hoeft niet ontzout).' }
 
 ];

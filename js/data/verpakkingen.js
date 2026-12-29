@@ -63,6 +63,8 @@ window.VERPAKKINGEN = [
     tip: 'Mais over? Lekker door een salade, wrap of omelet, of in een soep.' },
   { n: ['kimchi'], maat: 'g', pak: [300], wat: 'pot',
     tip: 'Kimchi over? Open blijft hij weken goed in de koelkast en wordt hij steeds zuurder. Dat is juist lekker in kimchi fried rice, of naast een gebakken ei.' },
+  { n: ['luncheon meat'], maat: 'g', pak: [200, 340], wat: 'blik',
+    tip: 'Luncheon meat over? In een afgesloten bakje (niet in het blik) blijft het 3 dagen goed in de koelkast. Bak plakjes knapperig voor bij een gebakken ei, in gebakken rijst of op een broodje.' },
   { n: ['tahoe'], maat: 'g', pak: [360, 500], wat: 'blok',
     tip: 'Tahoe over? Leg hem in een bakje onder water in de koelkast en ververs het water elke dag; zo blijft hij 3 à 4 dagen goed. Bak blokjes knapperig voor een wokgerecht of salade.' },
 

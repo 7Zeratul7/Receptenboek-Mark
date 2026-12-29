@@ -390,5 +390,10 @@ window.HOOFD = {
   maqluba: ['kip', 'rijst', 'aubergine', 'bloemkool'],
   'gundel-palacsinta': ['flensjes', 'walnoten', 'chocoladesaus'],
   'ga-xao-sa-ot': ['kip', 'citroengras', 'rijst', 'sperziebonen'],
-  'aji-de-gallina': ['kip', 'romige pepersaus', 'rijst', 'aardappel']
+  'aji-de-gallina': ['kip', 'romige pepersaus', 'rijst', 'aardappel'],
+  'beef-stew-dumplings': ['rundvlees', 'donker bier', 'wortel', 'deegballetjes'],
+  soutzoukakia: ['gehakt', 'tomatensaus', 'rijst'],
+  dampfnudeln: ['gistbolletjes', 'karamel', 'vanillesaus'],
+  'budae-jjigae': ['worst', 'luncheon meat', 'kimchi', 'ramen'],
+  'moksi-alesi': ['rijst', 'kip', 'zoutvlees', 'kousenband']
 };

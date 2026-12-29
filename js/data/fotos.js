@@ -150,6 +150,12 @@ window.FOTOS = {
   "licentie": "CC BY 2.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Beef_and_broccoli_stir_fry.jpg"
  },
+ "beef-stew-dumplings": {
+  "src": "img/beef-stew-dumplings.jpg",
+  "auteur": "Conall",
+  "licentie": "CC BY 2.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:Slow_cooked_venison_stew_with_dumplings.jpg"
+ },
  "bibimbap": {
   "src": "img/bibimbap.jpg",
   "auteur": "Sous Chef",
@@ -215,6 +221,12 @@ window.FOTOS = {
   "auteur": "Arnold Gatilao",
   "licentie": "CC BY 2.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Red_Beans_and_Rice.jpg"
+ },
+ "budae-jjigae": {
+  "src": "img/budae-jjigae.jpg",
+  "auteur": "T.Tseng",
+  "licentie": "CC BY 2.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:Budae_jjigae_(28587380901).jpg"
  },
  "bulgogi": {
   "src": "img/bulgogi.jpg",
@@ -365,6 +377,12 @@ window.FOTOS = {
   "auteur": "AugustineKajur",
   "licentie": "CC BY-SA 4.0",
   "bron": "https://commons.wikimedia.org/wiki/File:Dal_Tadka-Delhi.jpg"
+ },
+ "dampfnudeln": {
+  "src": "img/dampfnudeln.jpg",
+  "auteur": "Oliver s. at German Wikipedia",
+  "licentie": "CC BY-SA 3.0",
+  "bron": "https://commons.wikimedia.org/wiki/File:CDampfnudelnWP6.jpg"
  },
  "draadjesvlees": {
   "src": "img/draadjesvlees.jpg",
@@ -1869,6 +1887,12 @@ window.FOTOS = {
   "auteur": "Hongreddotbrewhouse",
   "licentie": "CC BY-SA 3.0",
   "bron": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg"
+ },
+ "soutzoukakia": {
+  "src": "img/soutzoukakia.jpg",
+  "auteur": "Perique des Palottes",
+  "licentie": "Public domain",
+  "bron": "https://commons.wikimedia.org/wiki/File:Soutzoukakia_smyrneika.jpg"
  },
  "souvlaki-tzatziki": {
   "src": "img/souvlaki-tzatziki.jpg",
