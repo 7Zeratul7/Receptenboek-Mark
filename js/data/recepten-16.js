@@ -1362,5 +1362,95 @@ RECEPTEN.push(
   ],
   tips: ['Snijd van het citroengras de harde buitenste bladeren en het droge topje af; alleen de onderste 10 cm, de lichte zachte kern, is fijn genoeg om op te eten. Hak hem zo fijn als je kunt, anders zit je op houtige draadjes te kauwen. Een hakmolentje helpt.', 'Geen vers citroengras? Een potje citroengraspasta (2 el) of diepvries gehakt citroengras werkt prima.', 'Kippendij is hier de beste keuze: die blijft sappig op het hoge vuur.'],
   alt: ['Met kipfilet: roerbak 1 minuut korter, anders wordt hij droog.', 'Met dunne reepjes varkenshaas of rundvlees (biefstuk): dezelfde marinade, 3 minuten roerbakken.', 'Met paksoi of broccoli in plaats van sperziebonen: stoom paksoi 4 minuten, broccoli 6 minuten.']
+},
+{
+  id: 'budae-jjigae', toegevoegd: '2026-12-29', naam: 'Budae jjigae (Koreaanse army stew met worst en ramen)',
+  ook: ['budae jjigae', 'budaejjigae', 'budae-jjigae', 'army stew', 'koreaanse army stew', 'legerpot', 'koreaanse legerstoof', 'koreaanse stoofpot met worst', 'ramen met worst', 'ramen met spam', 'spam stew', 'kimchi stoofpot', 'koreaanse hotpot', 'koreaanse eenpansgerecht'],
+  keuken: 'Koreaans', soort: 'Hoofdgerecht',
+  tijd: 30, pers: 4, niveau: 'Makkelijk', vega: false, pit: 2,
+  intro: 'De "legerpot" van Korea, ontstaan na de oorlog rond de Amerikaanse legerbases: luncheon meat, knakworstjes en baked beans in een pittige bouillon met kimchi en gochujang, met instant ramen erin en een plakje kaas dat bovenop smelt. Het klinkt als een rommelpot, maar het is in Korea een geliefde klassieker, waar je met z\'n allen uit één pan eet. Klaar in een half uur, en de ingrediënten liggen allemaal in de supermarkt.',
+  gerei: [
+    { tool: 'hapjespan', tekst: 'Brede, ondiepe pan of Dutch oven (26 à 28 cm) die je op tafel kunt zetten', of: 'In Korea staat de pan op een gasbrandertje op tafel; een gewone pan die je meeneemt naar tafel is prima.' },
+    { tool: 'kookpan', tekst: 'Kookpan of rijstkoker voor de rijst' }
+  ],
+  ingr: [
+    { kop: 'Saus' },
+    { n: 'gochujang', q: 2, u: 'el', x: 'Koreaanse chilipasta' },
+    { n: 'chilivlokken', q: 1, u: 'tl', x: 'of Koreaanse gochugaru' },
+    { n: 'sojasaus', q: 2, u: 'el' },
+    { n: 'knoflook', q: 3, u: 'teen', x: 'geperst' },
+    { n: 'suiker', q: 1, u: 'tl' },
+    { kop: 'Pan' },
+    { n: 'luncheon meat', q: 340, u: 'g', x: '1 blik (zoals SPAM), in plakken van ½ cm' },
+    { n: 'knakworstjes', q: 6, u: 'st', x: 'schuin in plakjes van 1 cm' },
+    { n: 'kimchi', q: 300, u: 'g', x: 'met een beetje van het sap' },
+    { n: 'ui', p: 'uien', q: 1, u: 'st', x: 'in halve ringen' },
+    { n: 'champignons', q: 250, u: 'g', x: 'in plakjes' },
+    { n: 'lente-ui', p: 'lente-uien', q: 3, u: 'st', x: 'schuin in stukjes van 3 cm' },
+    { n: 'baked beans', q: 200, u: 'g', x: 'een half blik' },
+    { n: 'kippenbouillon', q: 1000, u: 'ml', x: 'van 2 blokjes, of runderbouillon' },
+    { n: 'ramennoedels', q: 2, u: 'st', x: 'pakjes instant ramen, het kruidenzakje gebruik je niet' },
+    { n: 'cheddar', q: 2, u: 'plak', x: 'smeltkaas of plakjes cheddar' },
+    { kop: 'Erbij' },
+    { n: 'rijst', q: 250, u: 'g', x: 'witte rijst of jasmijnrijst' }
+  ],
+  stappen: [
+    { kop: 'Erbij', t: 'Kook de rijst volgens de verpakking, of in de rijstkoker.', min: 15 },
+    { kop: 'Saus', t: 'Roer de gochujang, de chilivlokken, de sojasaus, de knoflook en de suiker in een kommetje tot een dikke rode pasta.' },
+    { kop: 'Pan', t: 'Leg alles in groepjes naast elkaar in de koude pan, zoals in Korea: de luncheon meat, de worstjes, de kimchi, de ui, de champignons en de lente-uien, met de baked beans in het midden. Schep de saus in het midden boven op de bonen.' },
+    { t: 'Giet de bouillon er voorzichtig langs de rand bij. Breng op hoog vuur aan de kook en laat dan 8 minuten stevig doorkoken, tot de ui zacht is en de bouillon rood en pittig. Roer de saus pas nu een beetje door de bouillon.', min: 10 },
+    { t: 'Leg de blokken ramen (droog, zoals ze uit het pakje komen) in het midden en leg de plakjes kaas erop. Laat 3 à 4 minuten koken, tot de noedels zacht zijn; duw ze na 2 minuten voorzichtig onder en trek ze los met eetstokjes.', min: 4 },
+    { t: 'Zet de pan midden op tafel. Iedereen schept zelf noedels, worst en bouillon in een kom, met een schep rijst ernaast of erin.' }
+  ],
+  tips: ['Luncheon meat (ham in blik) ligt bij de soepen en blikken: SPAM, Tulip of het huismerk. Het is zout; daarom staat er geen extra zout in het recept.', 'Hoe zuurder en ouder de kimchi, hoe beter de bouillon. Een pot kimchi die al een paar weken open is, is hier precies goed.', 'Wordt de bouillon te dik door de noedels, giet er dan een scheut heet water bij; in Korea vullen ze de pan steeds bij en gooien er een tweede pakje ramen in.'],
+  alt: ['Met rundergehakt: bak 200 g gehakt met 1 el sojasaus rul en leg het als extra groepje in de pan.', 'Met tofu: 200 g stevige tofu in plakken als extra groepje; of extra groente zoals paksoi of Chinese kool.', 'Minder pittig: 1 el gochujang en geen chilivlokken (1 pepertje in plaats van 2).']
+},
+{
+  id: 'moksi-alesi', toegevoegd: '2026-12-29', naam: 'Moksi alesi (Surinaamse rijst met kip, zoutvlees en bonen)',
+  ook: ['moksi alesi', 'moksi-alesi', 'moksi aleisi', 'moksi rijst', 'surinaamse rijst', 'gemengde rijst', 'rijst met zoutvlees', 'rijst met kip en bonen', 'surinaamse rijst met kip', 'rijst met black eyes', 'rijst met bonen surinaams', 'one pot rijst surinaams'],
+  keuken: 'Surinaams', soort: 'Hoofdgerecht',
+  tijd: 75, pers: 4, niveau: 'Makkelijk', vega: false, pit: 1,
+  intro: '"Moksi alesi" is Sranantongo voor gemengde rijst: de rijst gaart in één pan met kip, zoutvlees, bonen, ui en tomaat, met een hele madame jeanette voor de geur en selderij voor de frisheid. Hij zuigt alle smaak op en wordt hartig, een beetje zout en heel vol. Een creools eenpansgerecht dat op elke Surinaamse verjaardag staat. Met in knoflook gebakken kousenband erbij is het een complete maaltijd.',
+  gerei: [
+    { tool: 'braadpan', tekst: 'Dutch oven of hoge kookpan (24 à 26 cm) met een goed sluitende deksel' },
+    { tool: 'kookpan', tekst: 'Kleine kookpan om het zoutvlees te ontzouten' },
+    { tool: 'koekenpan', tekst: 'Koekenpan of wok voor de kousenband' }
+  ],
+  ingr: [
+    { kop: 'Rijst' },
+    { n: 'zoutvlees', q: 300, u: 'g', x: 'uit de toko of van de Surinaamse slager', of: { q: 1, u: 'st', n: 'rookworst' } },
+    { n: 'kippendijfilet', q: 500, u: 'g', x: 'in stukken van 3 cm' },
+    { n: 'zwarte peper', q: 0.5, u: 'tl' },
+    { n: 'knoflook', q: 4, u: 'teen', x: 'geperst' },
+    { n: 'zonnebloemolie', q: 2, u: 'el' },
+    { n: 'ui', p: 'uien', q: 1, u: 'st', x: 'gesnipperd' },
+    { n: 'tomaat', p: 'tomaten', q: 2, u: 'st', x: 'in blokjes' },
+    { n: 'tomatenpuree', q: 1, u: 'el' },
+    { n: 'rijst', q: 350, u: 'g', x: 'langkorrelrijst, afgespoeld' },
+    { n: 'kidneybonen', q: 240, u: 'g', x: 'uitgelekt en afgespoeld; of black-eyed bonen' },
+    { n: 'kippenbouillon', q: 700, u: 'ml', x: 'van 1 blokje' },
+    { n: 'laurierblad', p: 'laurierbladeren', q: 2, u: 'st' },
+    { n: 'madame jeanette', p: 'madame jeanettes', q: 1, u: 'st', x: 'heel, niet aansnijden' },
+    { n: 'verse selderij', q: 15, u: 'g', x: 'bladselderij (soepselderij), fijngesneden' },
+    { n: 'roomboter', q: 1, u: 'el' },
+    { kop: 'Kousenband' },
+    { n: 'kousenband', q: 400, u: 'g', x: 'in stukken van 4 cm, of sperziebonen' },
+    { n: 'zonnebloemolie', q: 1, u: 'el' },
+    { n: 'knoflook', q: 2, u: 'teen', x: 'fijngehakt' },
+    { n: 'zout', q: 1, u: 'snuf' }
+  ],
+  stappen: [
+    { kop: 'Rijst', t: 'Ontzout het zoutvlees: zet het in de kleine pan onder koud water, breng aan de kook en laat 15 minuten zachtjes koken. Giet af, spoel af en snijd het in blokjes van 1½ cm. Proef een stukje: is het nog erg zout, kook het dan nog 10 minuten in vers water. Gebruik je rookworst, snijd hem dan gewoon in plakjes.', min: 15 },
+    { t: 'Meng intussen de kip met de peper en de helft van de knoflook.' },
+    { t: 'Verhit de olie in de Dutch oven op middelhoog vuur. Bak de kip 5 minuten rondom bruin. Doe het zoutvlees erbij en bak 2 minuten mee.', min: 7 },
+    { t: 'Doe de ui en de rest van de knoflook erbij en bak 3 minuten. Roer de tomaten en de tomatenpuree erdoor en laat 3 minuten zacht worden.', min: 6 },
+    { t: 'Roer de rijst en de bonen erdoor, zodat de rijst glanst. Giet de bouillon erbij en leg de laurier en de hele madame jeanette erop. Breng aan de kook, roer één keer goed om, leg de deksel erop en zet het vuur op de laagste stand. Laat 20 minuten garen zonder de deksel op te tillen.', min: 20 },
+    { kop: 'Kousenband', t: 'Breng intussen een pan water met zout aan de kook en kook de kousenband 3 minuten; giet af. Verhit de olie in de koekenpan en bak de kousenband met de knoflook en het zout 4 minuten, tot hij gaar is maar nog een beetje bite heeft.', min: 7, stoom: 'de kousenband 6 minuten' },
+    { kop: 'Rijst', t: 'Haal de pan van het vuur en laat hem met de deksel erop 5 minuten staan. Vis de madame jeanette er heel uit (barst hij open, dan wordt het heel pittig) en de laurier. Schep de boter en de selderij door de rijst en proef of er nog zout bij moet; met zoutvlees is dat meestal niet nodig.', min: 5 },
+    { t: 'Schep de moksi alesi op de borden met de kousenband ernaast.' }
+  ],
+  tips: ['Zoutvlees is gepekeld rundvlees, Surinaamse stijl. Bij de toko en de Surinaamse slager ligt het in de koeling. Het geeft de rijst zijn typische hartige smaak; ontzouten is echt nodig, anders wordt de rijst te zout.', 'Kleeft de rijst aan de bodem, geen probleem: dat korstje (bon) vinden veel Surinamers het lekkerst.', 'Wil je hem pittiger, prik dan met een vork een paar gaatjes in de madame jeanette voor hij in de pan gaat.'],
+  alt: ['Met rookworst in plaats van zoutvlees: hij hoeft niet ontzout; doe er dan wel ½ tl zout bij de bouillon.', 'Met kokosmelk: vervang 200 ml van de bouillon door kokosmelk, voor een romige, zoetere rijst.', 'Met een stuk gezouten vis (bakkeljauw) erbij, zoals veel families doen: ontzout 200 g een nacht in water en stoof het in stukjes mee.'],
+  bij: ['bakabana']
 }
 );

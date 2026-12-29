@@ -179,6 +179,11 @@ window.UIEN = {
     'rabo-de-toro': { ui: ['gele ui', 'Gesnipperd en goudbruin gebakken smelt hij in drie uur stoven helemaal weg in de wijnsaus en maakt hem zoet en dik', 'sjalot', 'rode ui'] },
     'maqluba': { ui: ['gele ui', 'Kort meegebakken met de kip geeft hij de rijst en de bouillon een zoete, hartige basis', 'witte ui', 'sjalot'] },
     'ga-xao-sa-ot': { ui: ['gele ui', 'In partjes blijft hij in de hete wok nog licht knapperig en zoet, naast de scherpe sjalot en het citroengras', 'witte ui', 'rode ui'] },
-    'aji-de-gallina': { ui: ['gele ui', 'Fijngesnipperd en heel zacht gebakken wordt hij zoet en verdwijnt hij in de romige gele saus; hij hoort niet te kleuren', 'witte ui', 'rode ui'] }
+    'aji-de-gallina': { ui: ['gele ui', 'Fijngesnipperd en heel zacht gebakken wordt hij zoet en verdwijnt hij in de romige gele saus; hij hoort niet te kleuren', 'witte ui', 'rode ui'] },
+    /* Week van 2026-12-29 */
+    'beef-stew-dumplings': { ui: ['gele ui', 'In grove stukken blijft hij in tweeënhalf uur stoven net heel en maakt hij de biersaus zoet en rond', 'sjalot', 'rode ui'] },
+    'soutzoukakia': { ui: ['gele ui', 'Zacht gebakken geeft hij de tomatensaus een zoete basis naast het kaneelstokje', 'witte ui', 'sjalot'] },
+    'budae-jjigae': { ui: ['gele ui', 'In halve ringen wordt hij in de pittige bouillon zacht en zoet; dat tempert de scherpte van de gochujang', 'witte ui', 'rode ui'] },
+    'moksi-alesi': { ui: ['gele ui', 'Gesnipperd en meegebakken met de kip verdwijnt hij in de rijst en geeft hij hem een zoete, hartige smaak', 'witte ui', 'sjalot'] }
   }
 };

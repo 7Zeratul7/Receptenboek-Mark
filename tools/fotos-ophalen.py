@@ -242,6 +242,11 @@ ARTIKELEN = {
     # rabo-de-toro: Wikipedia 'Rabo de toro' toont coda alla vaccinara (Romeinse ossenstaart met selderij), dus tegeltje
     'maqluba': 'Maqluba',
     'aji-de-gallina': 'Ají de gallina', 'gundel-palacsinta': 'Gundel pancake',
+    # 1.115.0
+    # beef-stew-dumplings: Wikipedia 'Dumpling (British)' toont wontons; deze foto is een Britse stoof met dumplings (hertenvlees)
+    # moksi-alesi: Wikipedia 'Moksi alesi' toont een landkaart, dus tegeltje
+    'beef-stew-dumplings': 'File:Slow cooked venison stew with dumplings.jpg', 'soutzoukakia': 'Soutzoukakia', 'dampfnudeln': 'Dampfnudel',
+    'budae-jjigae': 'Budae-jjigae',
 }
 
 VRIJ = re.compile(r'^(cc0|public domain|pd|cc by(-sa)? [\d.]+)', re.I)

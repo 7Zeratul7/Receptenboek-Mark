@@ -115,6 +115,6 @@ window.VRIEZER = [
   { n: ['ontbijtspek'], soort: 'spekPlakjes', stuk: 15 },
   { n: ['rookworst'], soort: 'rookworst', stuk: 275 },
   { n: ['braadworst'], soort: 'worst', stuk: 100 },
-  { n: ['ontbijtworstje'], soort: 'worst', stuk: 50 },
+  { n: ['ontbijtworstje', 'knakworstjes'], soort: 'worst', stuk: 50 },
   { n: ['mosselen'], soort: 'mosselen' }
 ];
